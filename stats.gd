@@ -1,3 +1,5 @@
+extends Node
+
 const BASE_MAX_HP = 1
 const BASE_SPEED = 600
 
