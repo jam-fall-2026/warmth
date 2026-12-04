@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://b0otqg6yaod8j"]
+
+[ext_resource type="Texture2D" uid="uid://c6ndnwoi4ho1s" path="res://icon.svg" id="1_ubfh8"]
+[ext_resource type="Script" uid="uid://dfr6prjrys7ip" path="res://player_component.gd" id="2_444vf"]
+
+[node name="Arena" type="Node2D" unique_id=1701602186]
+
+[node name="Camera" type="Camera2D" parent="." unique_id=1357270249]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1293160774]
+modulate = Color(0.45452422, 0.45452428, 0.45452422, 1)
+position = Vector2(71, -42)
+texture = ExtResource("1_ubfh8")
+
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=744661748]
+repeat_size = Vector2(128, 128)
+repeat_times = 10
+
+[node name="Player" type="Node2D" parent="." unique_id=1725769783]
+
+[node name="PlayerComponent" type="Node" parent="Player" unique_id=822101238 node_paths=PackedStringArray("entity")]
+script = ExtResource("2_444vf")
+entity = NodePath("..")
+
+[node name="Sprite2D" type="Sprite2D" parent="Player" unique_id=811422741]
+texture = ExtResource("1_ubfh8")

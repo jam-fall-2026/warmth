@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Equipment" format=3 uid="uid://btfiga1wuu7km"]
+
+[ext_resource type="Script" uid="uid://cuohepi54k8cg" path="res://equipment/equipment.gd" id="1_fw536"]
+
+[resource]
+script = ExtResource("1_fw536")
+name = "Running Shoes"
+type = 1
+metadata/_custom_type_script = "uid://cuohepi54k8cg"
