@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://df1t8vg0lqvd6"]
+
+[ext_resource type="Script" uid="uid://dsuppriqy4ey4" path="res://enemies/components/walk_component.gd" id="1_h37p5"]
+
+[node name="WalkComponent" type="Node" unique_id=1773259643]
+script = ExtResource("1_h37p5")
