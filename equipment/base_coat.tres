@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="Equipment" format=3 uid="uid://d4ih87m7pxwtv"]
+
+[ext_resource type="Script" uid="uid://cuohepi54k8cg" path="res://equipment/equipment.gd" id="1_3hhjh"]
+
+[resource]
+script = ExtResource("1_3hhjh")
+name = "Basecoat"
+metadata/_custom_type_script = "uid://cuohepi54k8cg"

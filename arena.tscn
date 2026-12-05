@@ -2,7 +2,11 @@
 
 [ext_resource type="Texture2D" uid="uid://c6ndnwoi4ho1s" path="res://icon.svg" id="1_ubfh8"]
 [ext_resource type="PackedScene" uid="uid://bt16g47t1iepy" path="res://player_component.tscn" id="2_444vf"]
+<<<<<<< Updated upstream
 [ext_resource type="PackedScene" uid="uid://b48korhpkuxjt" path="res://enemies/foot_soldier.tscn" id="3_27ga2"]
+=======
+[ext_resource type="Texture2D" uid="uid://y7beew7dhqbq" path="res://fox.png" id="3_27ga2"]
+>>>>>>> Stashed changes
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_qsa81"]
 radius = 55.0
@@ -33,7 +37,8 @@ position_smoothing_speed = 10.0
 entity = NodePath("..")
 
 [node name="Sprite2D" type="Sprite2D" parent="Player" unique_id=811422741]
-texture = ExtResource("1_ubfh8")
+scale = Vector2(0.33419025, 0.33419037)
+texture = ExtResource("3_27ga2")
 
 [node name="FootSoldier" parent="." unique_id=1698442801 instance=ExtResource("3_27ga2")]
 collision_layer = 0
