@@ -12,5 +12,5 @@ enum Type {
 @export var scene: PackedScene
 
 @export_range(0, 100, 1, "or_greater", "suffix:hp") var hp_bonus: int
-@export_range(0, 2, 0.01, "or_greater", "suffix:×") var speed_mult: float = 1
+@export_range(0, 2, 0.01, "or_greater", "suffix:×") var accel_mult: float = 1
 @export_range(0, 2, 0.01, "or_greater", "suffix:×") var power_mult: float = 1
