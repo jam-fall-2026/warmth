@@ -29,8 +29,10 @@ speed = 250.0
 [node name="MeleeAttackComponent" parent="." unique_id=1896419177 node_paths=PackedStringArray("entity") instance=ExtResource("3_avumi")]
 entity = NodePath("..")
 
-[node name="HealthComponent" parent="." unique_id=1939018981 node_paths=PackedStringArray("entity") instance=ExtResource("4_ibqfv")]
+[node name="HealthComponent" parent="." unique_id=1939018981 node_paths=PackedStringArray("entity", "movement_component", "attack_component") instance=ExtResource("4_ibqfv")]
 entity = NodePath("..")
+movement_component = NodePath("../WalkComponent")
+attack_component = NodePath("../MeleeAttackComponent")
 max_hp = 50
 
 [node name="DropComponent" parent="." unique_id=154322017 node_paths=PackedStringArray("entity") instance=ExtResource("5_o12co")]
