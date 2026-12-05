@@ -4,7 +4,7 @@ extends Resource
 enum Type {
 	NONE,
 	COAT,
-	BOOT,
+	SHOE,
 	GLOVE,
 }
 

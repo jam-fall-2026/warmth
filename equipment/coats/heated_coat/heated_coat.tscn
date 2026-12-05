@@ -22,10 +22,12 @@ texture = ExtResource("3_yt0k5")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1036721058]
 texture = ExtResource("2_yt0k5")
+offset = Vector2(0, -250)
 
 [node name="Area2D" type="Area2D" parent="." unique_id=1834491920]
 collision_layer = 0
 monitorable = false
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=730807895]
+position = Vector2(0, 2)
 shape = SubResource("CircleShape2D_yi327")
