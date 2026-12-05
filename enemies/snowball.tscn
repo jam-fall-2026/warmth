@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://ctrrro738n6xu"]
+
+[ext_resource type="Texture2D" uid="uid://c6ndnwoi4ho1s" path="res://icon.svg" id="1_nnm82"]
+[ext_resource type="Script" uid="uid://dunceliijnjjm" path="res://enemies/snowball.gd" id="1_qq5oe"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_y2ry1"]
+radius = 30.0
+
+[node name="Snowball" type="CharacterBody2D" unique_id=438455056]
+collision_layer = 0
+script = ExtResource("1_qq5oe")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2058705711]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_nnm82")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=473309675]
+shape = SubResource("CircleShape2D_y2ry1")

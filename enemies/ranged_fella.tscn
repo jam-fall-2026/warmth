@@ -2,6 +2,8 @@
 
 [ext_resource type="Texture2D" uid="uid://c6ndnwoi4ho1s" path="res://icon.svg" id="1_eif0k"]
 [ext_resource type="PackedScene" uid="uid://cb50tw5feb4dq" path="res://enemies/components/ranged_walk_component.tscn" id="2_cog0x"]
+[ext_resource type="PackedScene" uid="uid://cdxoarqna742b" path="res://enemies/components/shooting_component.tscn" id="3_rrcj0"]
+[ext_resource type="PackedScene" uid="uid://ctrrro738n6xu" path="res://enemies/snowball.tscn" id="4_yl2k6"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_cog0x"]
 radius = 65.03076
@@ -17,3 +19,8 @@ shape = SubResource("CircleShape2D_cog0x")
 [node name="RangedWalkComponent" parent="." unique_id=1972433428 node_paths=PackedStringArray("entity") instance=ExtResource("2_cog0x")]
 entity = NodePath("..")
 speed = 250.0
+
+[node name="ShootingComponent" parent="." unique_id=250990999 node_paths=PackedStringArray("entity") instance=ExtResource("3_rrcj0")]
+entity = NodePath("..")
+projectile = ExtResource("4_yl2k6")
+projectile_speed = 500.0
