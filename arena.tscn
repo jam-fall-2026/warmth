@@ -1,42 +1,16 @@
 [gd_scene format=3 uid="uid://b0otqg6yaod8j"]
 
-[ext_resource type="Texture2D" uid="uid://c6ndnwoi4ho1s" path="res://icon.svg" id="1_ubfh8"]
-[ext_resource type="PackedScene" uid="uid://bt16g47t1iepy" path="res://player_component.tscn" id="2_444vf"]
-[ext_resource type="PackedScene" uid="uid://cno83ab77go37" path="res://fox.tscn" id="2_h0wof"]
+[ext_resource type="PackedScene" uid="uid://bb3snf5bw0dqo" path="res://snow_background.tscn" id="1_27ga2"]
+[ext_resource type="PackedScene" uid="uid://crdqi73uiu4aw" path="res://player/player.tscn" id="2_27ga2"]
 [ext_resource type="PackedScene" uid="uid://b48korhpkuxjt" path="res://enemies/foot_soldier.tscn" id="3_27ga2"]
 
-[sub_resource type="CircleShape2D" id="CircleShape2D_qsa81"]
-radius = 55.0
-
 [node name="Arena" type="Node2D" unique_id=1701602186]
+y_sort_enabled = true
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1293160774]
-modulate = Color(0.45452422, 0.45452428, 0.45452422, 1)
-position = Vector2(71, -42)
-texture = ExtResource("1_ubfh8")
+[node name="SnowBackground" parent="." unique_id=1330086100 instance=ExtResource("1_27ga2")]
+z_index = -1
 
-[node name="Parallax2D" type="Parallax2D" parent="." unique_id=744661748]
-repeat_size = Vector2(128, 128)
-repeat_times = 10
-
-[node name="Player" type="CharacterBody2D" parent="." unique_id=1958192959 groups=["player"]]
-collision_layer = 0
-
-[node name="Fox" parent="Player" unique_id=1573534208 instance=ExtResource("2_h0wof")]
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=1637676430]
-shape = SubResource("CircleShape2D_qsa81")
-
-[node name="Camera" type="Camera2D" parent="Player" unique_id=1357270249]
-process_callback = 0
-position_smoothing_enabled = true
-position_smoothing_speed = 10.0
-
-[node name="PlayerComponent" parent="Player" unique_id=878992071 node_paths=PackedStringArray("entity") instance=ExtResource("2_444vf")]
-entity = NodePath("..")
-
-[node name="Sprite2D" type="Sprite2D" parent="Player" unique_id=811422741]
-scale = Vector2(0.33419025, 0.33419037)
+[node name="Player" parent="." unique_id=2128749929 instance=ExtResource("2_27ga2")]
 
 [node name="FootSoldier" parent="." unique_id=1698442801 instance=ExtResource("3_27ga2")]
 collision_layer = 0

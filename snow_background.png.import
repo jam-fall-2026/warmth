@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b2j6fepqwgu0k"
-path="res://.godot/imported/puff.png-0c871f33e1a75aeb0f2b6e77ba166771.ctex"
+uid="uid://diex247spp707"
+path="res://.godot/imported/snow_background.png-60d7da893e9e7ce0519ecbde7158ec20.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://puff.png"
-dest_files=["res://.godot/imported/puff.png-0c871f33e1a75aeb0f2b6e77ba166771.ctex"]
+source_file="res://snow_background.png"
+dest_files=["res://.godot/imported/snow_background.png-60d7da893e9e7ce0519ecbde7158ec20.ctex"]
 
 [params]
 

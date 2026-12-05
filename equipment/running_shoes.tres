@@ -1,9 +1,12 @@
 [gd_resource type="Resource" script_class="Equipment" format=3 uid="uid://btfiga1wuu7km"]
 
 [ext_resource type="Script" uid="uid://cuohepi54k8cg" path="res://equipment/equipment.gd" id="1_fw536"]
+[ext_resource type="PackedScene" uid="uid://cy3b4ayoca63b" path="res://equipment/running_shoes.tscn" id="1_ignhk"]
 
 [resource]
 script = ExtResource("1_fw536")
 name = "Running Shoes"
 type = 1
+scene = ExtResource("1_ignhk")
+accel_mult = 2.0
 metadata/_custom_type_script = "uid://cuohepi54k8cg"

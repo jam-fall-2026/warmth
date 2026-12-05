@@ -21,6 +21,8 @@ Stats="*uid://b64i21ksiuaf7"
 
 [display]
 
+window/size/viewport_width=3456
+window/size/viewport_height=1944
 window/stretch/mode="viewport"
 
 [input]

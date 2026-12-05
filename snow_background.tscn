@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://bb3snf5bw0dqo"]
+
+[ext_resource type="Texture2D" uid="uid://diex247spp707" path="res://snow_background.png" id="1_8ncka"]
+
+[node name="SnowBackground" type="Parallax2D" unique_id=1330086100]
+repeat_size = Vector2(893, 626)
+repeat_times = 10
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=586435437]
+texture = ExtResource("1_8ncka")
