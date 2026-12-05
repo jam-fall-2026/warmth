@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="Equipment" format=3 uid="uid://dwa4uqmja44l"]
+
+[ext_resource type="PackedScene" uid="uid://cj1086jbf74dl" path="res://equipment/coats/xmas/xmas.tscn" id="1_ek4wl"]
+[ext_resource type="Script" uid="uid://cuohepi54k8cg" path="res://equipment/equipment.gd" id="2_cyrfk"]
+
+[resource]
+script = ExtResource("2_cyrfk")
+name = "Santa's Pullover"
+type = 1
+scene = ExtResource("1_ek4wl")
+metadata/_custom_type_script = "uid://cuohepi54k8cg"
