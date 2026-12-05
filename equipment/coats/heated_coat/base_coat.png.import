@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c1ou5kniiij8x"
-path="res://.godot/imported/base_coat.png-5430841a8ed43b58e93fa6b7ca9f4e82.ctex"
+path="res://.godot/imported/base_coat.png-a754fdb574ac272a3ccea300b35fb2e9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://equipment/base_coat.png"
-dest_files=["res://.godot/imported/base_coat.png-5430841a8ed43b58e93fa6b7ca9f4e82.ctex"]
+source_file="res://equipment/coats/heated_coat/base_coat.png"
+dest_files=["res://.godot/imported/base_coat.png-a754fdb574ac272a3ccea300b35fb2e9.ctex"]
 
 [params]
 

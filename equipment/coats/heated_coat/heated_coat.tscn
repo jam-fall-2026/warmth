@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://bhi1cxdjbdx8m"]
 
-[ext_resource type="Script" uid="uid://bpnot6xs4kiix" path="res://equipment/heated_coat.gd" id="1_pq7au"]
+[ext_resource type="Script" uid="uid://bpnot6xs4kiix" path="res://equipment/coats/heated_coat/heated_coat.gd" id="1_pq7au"]
 [ext_resource type="Texture2D" uid="uid://c3vea3ade4qkd" path="res://Red Ring.png" id="2_qlh5f"]
-[ext_resource type="Texture2D" uid="uid://c1ou5kniiij8x" path="res://base_coat.png" id="2_yt0k5"]
+[ext_resource type="Texture2D" uid="uid://c1ou5kniiij8x" path="res://equipment/coats/heated_coat/base_coat.png" id="2_yt0k5"]
 [ext_resource type="Texture2D" uid="uid://bt05wkdv8dt2o" path="res://Red Circle.png" id="3_yt0k5"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_yi327"]

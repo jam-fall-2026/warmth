@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="Equipment" format=3 uid="uid://d4ih87m7pxwtv"]
 
 [ext_resource type="Script" uid="uid://cuohepi54k8cg" path="res://equipment/equipment.gd" id="1_3hhjh"]
-[ext_resource type="PackedScene" uid="uid://bhi1cxdjbdx8m" path="res://equipment/heated_coat.tscn" id="1_l4fvs"]
+[ext_resource type="PackedScene" uid="uid://bhi1cxdjbdx8m" path="res://equipment/coats/heated_coat/heated_coat.tscn" id="1_l4fvs"]
 
 [resource]
 script = ExtResource("1_3hhjh")
