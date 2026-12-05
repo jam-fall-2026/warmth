@@ -1,5 +1,8 @@
 extends Node
 
+signal hp_changed(value: int)
+signal max_hp_changed(value: int)
+
 const BASE_MAX_HP = 10
 const BASE_ACCEL = 22
 
@@ -14,4 +17,4 @@ var coats: Array[Equipment]
 
 func apply(equipment: Equipment) -> void:
 	max_hp += equipment.hp_bonus
-	accel *= equipment.accel_bonus
+	accel *= equipment.accel_mult
