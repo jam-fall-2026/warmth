@@ -1,0 +1,21 @@
+class_name EquipmentNode
+extends Node2D
+
+@export var entity: CharacterBody2D
+
+var entity_sprite: AnimatedSprite2D
+
+@onready var sprite: Sprite2D = $Sprite2D
+
+
+func _ready() -> void:
+	entity_sprite = entity.get_node(^"Sprite")
+	entity_sprite.frame_changed.connect(_on_entity_frame_changed)
+
+
+func _on_entity_frame_changed() -> void:
+	sprite.frame = entity_sprite.frame
+
+
+func _process(_delta: float) -> void:
+	sprite.flip_h = entity_sprite.flip_h

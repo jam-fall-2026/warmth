@@ -1,6 +1,9 @@
 extends Node
 
+signal direction_changed(is_left: bool)
+
 @export var entity: CharacterBody2D
+@export var sprite: AnimatedSprite2D
 
 const DASH_ACCEL: float = 1000
 const TOP_SPEED: float = 3000
@@ -11,7 +14,7 @@ var decel: Vector2 = Vector2(0., 0.)
 
 var is_dash_mode: bool = false
 var is_dash_on_cooldown: bool = false
-var is_facing_left: bool = true
+var is_facing_left: bool = true : set = _set_is_facing_left
 
 func _physics_process(_delta: float) -> void:
 	var movement_input: Vector2 = Input.get_vector(&"move_left", &"move_right", &"move_up", &"move_down")
@@ -48,9 +51,9 @@ func _physics_process(_delta: float) -> void:
 		pass
 	
 	if is_facing_left:
-		$"../Fox".get_node("Sprite2D").flip_h = false
+		sprite.flip_h = false
 	else:
-		$"../Fox".get_node("Sprite2D").flip_h = true
+		sprite.flip_h = true
 	
 	entity.move_and_slide()
 
@@ -63,3 +66,9 @@ func _input(event: InputEvent) -> void:
 					is_dash_on_cooldown = true
 					await get_tree().create_timer(1).timeout
 					is_dash_on_cooldown = false
+
+
+func _set_is_facing_left(value: bool) -> void:
+	if is_facing_left != value:
+		direction_changed.emit(value)
+	is_facing_left = value
