@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://bm7xuk5hbwuk4"]
+
+[ext_resource type="Script" uid="uid://wjy0dlih6axi" path="res://equipment/equipment_node.gd" id="1_c8wh4"]
+[ext_resource type="Texture2D" uid="uid://i8tg08bf7vsl" path="res://equipment/coats/spark_jacket/left.png" id="2_uo8lb"]
+[ext_resource type="Texture2D" uid="uid://hgrjvn0ili0a" path="res://equipment/coats/spark_jacket/right.png" id="3_xdawu"]
+
+[node name="SparkJacket" type="Node2D" unique_id=2111385820]
+script = ExtResource("1_c8wh4")
+metadata/_custom_type_script = "uid://wjy0dlih6axi"
+
+[node name="Left" type="Sprite2D" parent="." unique_id=247523385]
+position = Vector2(-27, -294)
+texture = ExtResource("2_uo8lb")
+
+[node name="Right" type="Sprite2D" parent="." unique_id=1578736197]
+position = Vector2(82, -348)
+texture = ExtResource("3_xdawu")
