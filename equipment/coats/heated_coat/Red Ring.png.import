@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c3vea3ade4qkd"
-path="res://.godot/imported/Red Ring.png-352649da9262c7be2d2c8efa38434259.ctex"
+path="res://.godot/imported/Red Ring.png-3e429b9afa96fb86bac6351c203a13cf.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Red Ring.png"
-dest_files=["res://.godot/imported/Red Ring.png-352649da9262c7be2d2c8efa38434259.ctex"]
+source_file="res://equipment/coats/heated_coat/Red Ring.png"
+dest_files=["res://.godot/imported/Red Ring.png-3e429b9afa96fb86bac6351c203a13cf.ctex"]
 
 [params]
 

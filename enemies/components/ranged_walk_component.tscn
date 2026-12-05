@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cb50tw5feb4dq"]
+
+[ext_resource type="Script" uid="uid://di8pf1t5c6kq8" path="res://enemies/components/ranged_walk_component.gd" id="1_defpx"]
+
+[node name="RangedWalkComponent" type="Node" unique_id=1972433428]
+script = ExtResource("1_defpx")

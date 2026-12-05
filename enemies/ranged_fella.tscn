@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://cmkdqcdxcpyap"]
+
+[ext_resource type="Texture2D" uid="uid://c6ndnwoi4ho1s" path="res://icon.svg" id="1_eif0k"]
+[ext_resource type="PackedScene" uid="uid://cb50tw5feb4dq" path="res://enemies/components/ranged_walk_component.tscn" id="2_cog0x"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_cog0x"]
+radius = 65.03076
+
+[node name="RangedFella" type="CharacterBody2D" unique_id=165997347]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2099429679]
+texture = ExtResource("1_eif0k")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1541156956]
+shape = SubResource("CircleShape2D_cog0x")
+
+[node name="RangedWalkComponent" parent="." unique_id=1972433428 node_paths=PackedStringArray("entity") instance=ExtResource("2_cog0x")]
+entity = NodePath("..")
+speed = 250.0

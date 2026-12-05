@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bt05wkdv8dt2o"
-path="res://.godot/imported/Red Circle.png-377e3d6c8a76bf46bae40ef6c7f41d79.ctex"
+path="res://.godot/imported/Red Circle.png-d509a05bd4f55f08f2c248270b60f2ad.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Red Circle.png"
-dest_files=["res://.godot/imported/Red Circle.png-377e3d6c8a76bf46bae40ef6c7f41d79.ctex"]
+source_file="res://equipment/coats/heated_coat/Red Circle.png"
+dest_files=["res://.godot/imported/Red Circle.png-d509a05bd4f55f08f2c248270b60f2ad.ctex"]
 
 [params]
 
