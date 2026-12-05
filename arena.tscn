@@ -3,9 +3,30 @@
 [ext_resource type="PackedScene" uid="uid://bb3snf5bw0dqo" path="res://snow_background.tscn" id="1_27ga2"]
 [ext_resource type="PackedScene" uid="uid://crdqi73uiu4aw" path="res://player/player.tscn" id="2_27ga2"]
 [ext_resource type="PackedScene" uid="uid://b48korhpkuxjt" path="res://enemies/foot_soldier.tscn" id="3_27ga2"]
+[ext_resource type="Shader" uid="uid://c5c0m8b1tnjtv" path="res://wobble.gdshader" id="4_h0wof"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_4xgjc"]
+shader = ExtResource("4_h0wof")
+shader_parameter/amplitude = 2.0
+shader_parameter/noise_scale = 320.0
+shader_parameter/noise_speed = 10.0
 
 [node name="Arena" type="Node2D" unique_id=1701602186]
 y_sort_enabled = true
+
+[node name="Overlay" type="CanvasLayer" parent="." unique_id=1498783919]
+
+[node name="Wobble" type="ColorRect" parent="Overlay" unique_id=1461360547]
+material = SubResource("ShaderMaterial_4xgjc")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -667.0
+offset_top = -826.0
+offset_right = -667.0
+offset_bottom = -826.0
+grow_horizontal = 2
+grow_vertical = 2
 
 [node name="SnowBackground" parent="." unique_id=1330086100 instance=ExtResource("1_27ga2")]
 z_index = -1
