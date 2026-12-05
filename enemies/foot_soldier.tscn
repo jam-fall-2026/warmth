@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://c6ndnwoi4ho1s" path="res://icon.svg" id="1_1rabv"]
 [ext_resource type="PackedScene" uid="uid://df1t8vg0lqvd6" path="res://enemies/components/walk_component.tscn" id="2_neci8"]
+[ext_resource type="PackedScene" uid="uid://cgc4kueuiptt2" path="res://enemies/components/melee_attack_component.tscn" id="3_avumi"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_4xgjc"]
 radius = 65.03076
@@ -18,3 +19,6 @@ shape = SubResource("CircleShape2D_4xgjc")
 [node name="WalkComponent" parent="." unique_id=1773259643 node_paths=PackedStringArray("entity") instance=ExtResource("2_neci8")]
 entity = NodePath("..")
 speed = 250.0
+
+[node name="MeleeAttackComponent" parent="." unique_id=1896419177 node_paths=PackedStringArray("entity") instance=ExtResource("3_avumi")]
+entity = NodePath("..")

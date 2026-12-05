@@ -62,6 +62,8 @@ func _on_hitbox_body_entered(body: Node2D) -> void:
 	Stats.hp -= body.damage
 	if body.is_in_group("projectile"):
 		body.queue_free()
+	if body.is_in_group("enemy"):
+		print("rammer")
 	print(Stats.hp)
 
 func _input(event: InputEvent) -> void:
