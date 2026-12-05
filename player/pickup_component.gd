@@ -9,6 +9,9 @@ func _unhandled_key_input(event: InputEvent) -> void:
 		if pickup:
 			pickup.queue_free()
 			
-			var equipment = pickup.equipment.scene.instantiate()
-			equipment.entity = entity
-			entity.add_child(equipment)
+			var equipment := pickup.equipment
+			Stats.apply(equipment)
+			
+			var node = equipment.scene.instantiate()
+			node.entity = entity
+			entity.add_child(node)
