@@ -14,8 +14,9 @@ func _ready() -> void:
 
 
 func _on_entity_frame_changed() -> void:
-	sprite.frame = entity_sprite.frame
+	if sprite:
+		sprite.frame = entity_sprite.frame
 
 
 func _process(_delta: float) -> void:
-	sprite.flip_h = entity_sprite.flip_h
+	scale.x = abs(scale.x) * (-1 if entity_sprite.flip_h else 1)

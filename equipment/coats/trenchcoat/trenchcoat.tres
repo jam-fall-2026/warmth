@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="Equipment" format=3 uid="uid://b85bb5coc7ymc"]
+
+[ext_resource type="PackedScene" uid="uid://dyraeyipjh0hh" path="res://equipment/coats/trenchcoat/trenchcoat.tscn" id="1_56e7c"]
+[ext_resource type="Script" uid="uid://cuohepi54k8cg" path="res://equipment/equipment.gd" id="1_hn2eq"]
+
+[resource]
+script = ExtResource("1_hn2eq")
+name = "Trenchcoat"
+type = 1
+scene = ExtResource("1_56e7c")
+metadata/_custom_type_script = "uid://cuohepi54k8cg"

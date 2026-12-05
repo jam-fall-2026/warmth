@@ -14,4 +14,6 @@ func _unhandled_key_input(event: InputEvent) -> void:
 			
 			var node = equipment.scene.instantiate()
 			node.entity = entity
+			if equipment.type == Equipment.Type.COAT:
+				node.scale.x = 1 + (Stats.coats.size() - 1) * 0.125
 			entity.add_child(node)
