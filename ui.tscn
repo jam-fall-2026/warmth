@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://sc6b6rt404gw"]
+
+[ext_resource type="Texture2D" uid="uid://c6ndnwoi4ho1s" path="res://icon.svg" id="1_fyqef"]
+[ext_resource type="Script" uid="uid://by238hkugf2qg" path="res://ui.gd" id="1_m6e0p"]
+
+[node name="UI" type="CanvasLayer" unique_id=1324294834]
+script = ExtResource("1_m6e0p")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1986838416]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 16
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer" unique_id=1278667394]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="HpBar" type="TextureProgressBar" parent="MarginContainer/HBoxContainer" unique_id=1875069401]
+layout_mode = 2
+step = 0.0
+value = 50.0
+fill_mode = 3
+nine_patch_stretch = true
+stretch_margin_left = 64
+stretch_margin_top = 64
+stretch_margin_right = 64
+stretch_margin_bottom = 64
+texture_under = ExtResource("1_fyqef")
+texture_progress = ExtResource("1_fyqef")
+tint_under = Color(0, 0, 0, 1)

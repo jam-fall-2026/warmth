@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://b48korhpkuxjt"]
+
+[ext_resource type="Texture2D" uid="uid://c6ndnwoi4ho1s" path="res://icon.svg" id="1_1rabv"]
+[ext_resource type="PackedScene" uid="uid://df1t8vg0lqvd6" path="res://enemies/components/walk_component.tscn" id="2_neci8"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_4xgjc"]
+radius = 65.03076
+
+[node name="FootSoldier" type="CharacterBody2D" unique_id=1698442801]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1070653043]
+modulate = Color(0.8829012, 0.4337483, 0.1697666, 1)
+texture = ExtResource("1_1rabv")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1733689844]
+shape = SubResource("CircleShape2D_4xgjc")
+
+[node name="WalkComponent" parent="." unique_id=1773259643 node_paths=PackedStringArray("entity") instance=ExtResource("2_neci8")]
+entity = NodePath("..")
+speed = 250.0
