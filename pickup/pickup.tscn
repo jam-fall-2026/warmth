@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bx67t0qdrebpe"]
 
-[ext_resource type="Script" uid="uid://bjfn7khuv2pc1" path="res://pickup.gd" id="1_iqk3k"]
+[ext_resource type="Script" uid="uid://bjfn7khuv2pc1" path="res://pickup/pickup.gd" id="1_iqk3k"]
 [ext_resource type="Texture2D" uid="uid://bfite187i0lds" path="res://pickup/aura.png" id="2_amdaw"]
 [ext_resource type="Texture2D" uid="uid://b2lywhw20licl" path="res://pickup/shoe.png" id="2_weqpt"]
 
