@@ -1,10 +1,14 @@
 [gd_scene format=3 uid="uid://cy3b4ayoca63b"]
 
 [ext_resource type="Texture2D" uid="uid://bajwfhsskubfm" path="res://equipment/shoes/running_shoes/running_shoes.png" id="1_0dclc"]
+[ext_resource type="Script" uid="uid://wjy0dlih6axi" path="res://equipment/equipment_node.gd" id="1_vt02s"]
 
 [node name="RunningShoes" type="Node2D" unique_id=1091078039]
+script = ExtResource("1_vt02s")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=499276775]
-position = Vector2(74.4186, -55.81395)
+position = Vector2(0, -250)
 texture = ExtResource("1_0dclc")
 hframes = 2
+
+[node name="Node" type="Node" parent="." unique_id=824900245]

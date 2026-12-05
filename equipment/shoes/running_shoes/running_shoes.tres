@@ -2,11 +2,13 @@
 
 [ext_resource type="Script" uid="uid://cuohepi54k8cg" path="res://equipment/equipment.gd" id="1_fw536"]
 [ext_resource type="PackedScene" uid="uid://cy3b4ayoca63b" path="res://equipment/shoes/running_shoes/running_shoes.tscn" id="1_ignhk"]
+[ext_resource type="Texture2D" uid="uid://bajwfhsskubfm" path="res://equipment/shoes/running_shoes/running_shoes.png" id="3_kk71n"]
 
 [resource]
 script = ExtResource("1_fw536")
 name = "Running Shoes"
 type = 1
+sprite = ExtResource("3_kk71n")
 scene = ExtResource("1_ignhk")
 accel_mult = 2.0
 metadata/_custom_type_script = "uid://cuohepi54k8cg"
