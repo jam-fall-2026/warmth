@@ -2,13 +2,12 @@
 
 [ext_resource type="Texture2D" uid="uid://c6ndnwoi4ho1s" path="res://icon.svg" id="1_ubfh8"]
 [ext_resource type="PackedScene" uid="uid://bt16g47t1iepy" path="res://player_component.tscn" id="2_444vf"]
+[ext_resource type="PackedScene" uid="uid://b48korhpkuxjt" path="res://enemies/foot_soldier.tscn" id="3_27ga2"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_qsa81"]
 radius = 55.0
 
 [node name="Arena" type="Node2D" unique_id=1701602186]
-
-[node name="Camera" type="Camera2D" parent="." unique_id=1357270249]
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1293160774]
 modulate = Color(0.45452422, 0.45452428, 0.45452422, 1)
@@ -19,7 +18,15 @@ texture = ExtResource("1_ubfh8")
 repeat_size = Vector2(128, 128)
 repeat_times = 10
 
-[node name="Player" type="Node2D" parent="." unique_id=1725769783]
+[node name="Player" type="CharacterBody2D" parent="." unique_id=1958192959 groups=["player"]]
+collision_layer = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=1637676430]
+shape = SubResource("CircleShape2D_qsa81")
+
+[node name="Camera" type="Camera2D" parent="Player" unique_id=1357270249]
+process_callback = 0
+position_smoothing_enabled = true
 
 [node name="PlayerComponent" parent="Player" unique_id=878992071 node_paths=PackedStringArray("entity") instance=ExtResource("2_444vf")]
 entity = NodePath("..")
@@ -27,7 +34,5 @@ entity = NodePath("..")
 [node name="Sprite2D" type="Sprite2D" parent="Player" unique_id=811422741]
 texture = ExtResource("1_ubfh8")
 
-[node name="Area2D" type="Area2D" parent="Player/Sprite2D" unique_id=65411635]
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Player/Sprite2D/Area2D" unique_id=1637676430]
-shape = SubResource("CircleShape2D_qsa81")
+[node name="FootSoldier" parent="." unique_id=1698442801 instance=ExtResource("3_27ga2")]
+collision_layer = 0
