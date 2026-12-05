@@ -11,25 +11,47 @@ var decel: Vector2 = Vector2(0., 0.)
 
 var is_dash_mode: bool = false
 var is_dash_on_cooldown: bool = false
+var is_facing_left: bool = true
 
 func _physics_process(_delta: float) -> void:
 	var movement_input: Vector2 = Input.get_vector(&"move_left", &"move_right", &"move_up", &"move_down")
+	
 	if is_dash_mode:
 		if movement_input == Vector2(0., 0.):
-			print("Still dash to be implemented")
+			if is_facing_left:
+				accel = Vector2(-1, 0) * DASH_ACCEL
+			else:
+				accel = Vector2(1, 0) * DASH_ACCEL
 		else:
 			accel = movement_input * DASH_ACCEL
 		is_dash_mode = false
 	else:
 		accel = movement_input * Stats.accel
+	
 	decel.x = absf(entity.velocity.x) ** .4
 	decel.y = absf(entity.velocity.y) ** .4
 	if entity.velocity.x < 0:
 		decel.x *= -1
 	if entity.velocity.y < 0:
 		decel.y *= -1
+	
 	entity.velocity += accel - decel
 	entity.velocity = entity.velocity.clamp(Vector2(-TOP_SPEED, -TOP_SPEED), Vector2(TOP_SPEED, TOP_SPEED))
+	if entity.velocity == Vector2(0., 0.):
+		entity.velocity.is_zero_approx()
+	
+	if entity.velocity.x > 5:
+		is_facing_left = false
+	elif entity.velocity.x < -5:
+		is_facing_left = true
+	else:
+		pass
+	
+	if is_facing_left:
+		$"../Fox".get_node("Sprite2D").flip_h = false
+	else:
+		$"../Fox".get_node("Sprite2D").flip_h = true
+	
 	entity.move_and_slide()
 
 func _input(event: InputEvent) -> void:
