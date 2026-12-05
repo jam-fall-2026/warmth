@@ -6,8 +6,8 @@ signal max_hp_changed(value: int)
 const BASE_MAX_HP = 10
 const BASE_ACCEL = 22
 
-var hp = BASE_MAX_HP
-var max_hp = BASE_MAX_HP
+var hp = BASE_MAX_HP : set = _set_hp
+var max_hp = BASE_MAX_HP : set = _set_max_hp
 var accel = BASE_ACCEL
 
 var boots: Equipment
@@ -18,3 +18,11 @@ var coats: Array[Equipment]
 func apply(equipment: Equipment) -> void:
 	max_hp += equipment.hp_bonus
 	accel *= equipment.accel_mult
+
+func _set_hp(hp_value : int) -> void:
+	hp = hp_value
+	hp_changed.emit(hp_value)
+
+func _set_max_hp(max_hp_value : int) -> void:
+	max_hp = max_hp_value
+	max_hp_changed.emit(max_hp_value)

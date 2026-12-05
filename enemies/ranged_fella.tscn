@@ -4,11 +4,17 @@
 [ext_resource type="PackedScene" uid="uid://cb50tw5feb4dq" path="res://enemies/components/ranged_walk_component.tscn" id="2_cog0x"]
 [ext_resource type="PackedScene" uid="uid://cdxoarqna742b" path="res://enemies/components/shooting_component.tscn" id="3_rrcj0"]
 [ext_resource type="PackedScene" uid="uid://ctrrro738n6xu" path="res://enemies/snowball.tscn" id="4_yl2k6"]
+[ext_resource type="PackedScene" uid="uid://cdkclf5t8tcyc" path="res://enemies/components/health_component.tscn" id="5_d5iu2"]
+[ext_resource type="PackedScene" uid="uid://r13cv2b4evx5" path="res://enemies/components/drop_component.tscn" id="6_mdef7"]
+[ext_resource type="Script" uid="uid://cuohepi54k8cg" path="res://equipment/equipment.gd" id="7_xf5nq"]
+[ext_resource type="Resource" uid="uid://btfiga1wuu7km" path="res://equipment/shoes/running_shoes/running_shoes.tres" id="8_aycbl"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_cog0x"]
-radius = 65.03076
+radius = 60.0
 
 [node name="RangedFella" type="CharacterBody2D" unique_id=165997347]
+collision_layer = 4
+collision_mask = 4
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=2099429679]
 texture = ExtResource("1_eif0k")
@@ -24,3 +30,13 @@ speed = 250.0
 entity = NodePath("..")
 projectile = ExtResource("4_yl2k6")
 projectile_speed = 500.0
+
+[node name="HealthComponent" parent="." unique_id=1939018981 node_paths=PackedStringArray("entity") instance=ExtResource("5_d5iu2")]
+entity = NodePath("..")
+max_hp = 10
+
+[node name="DropComponent" parent="." unique_id=154322017 node_paths=PackedStringArray("entity") instance=ExtResource("6_mdef7")]
+entity = NodePath("..")
+drop_pool = Dictionary[ExtResource("7_xf5nq"), float]({
+ExtResource("8_aycbl"): 1.0
+})

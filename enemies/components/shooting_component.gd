@@ -15,11 +15,11 @@ func _physics_process(_delta: float) -> void:
 	var distance: Vector2 = player.global_position - entity.global_position
 	if absf(distance.x) < 1000 and absf(distance.y) < 800 and !is_on_cooldown:
 		var snowball: CharacterBody2D = projectile.instantiate()
-		entity.add_sibling(snowball)
 		snowball.position = entity.position
 		snowball.trajectory = distance.normalized()
 		snowball.speed = projectile_speed
 		snowball.damage = damage
+		entity.add_sibling(snowball)
 		
 		is_on_cooldown = true
 		$Timer.start(cooldown)

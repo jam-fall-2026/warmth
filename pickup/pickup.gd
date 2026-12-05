@@ -5,7 +5,6 @@ extends Area2D
 
 @onready var sprite: Sprite2D = $Sprite2D
 
-
 func _ready() -> void:
 	match equipment.type:
 		Equipment.Type.COAT: sprite.texture = preload("uid://cxr8oav62ut8k")

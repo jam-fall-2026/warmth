@@ -1,4 +1,4 @@
-extends Node2D
+extends Node
 
 @export var entity: Node2D
 
@@ -11,4 +11,5 @@ func trigger() -> void:
 	rng.rand_weighted(drop_pool.values())
 	var pickup := preload("uid://bx67t0qdrebpe").instantiate()
 	pickup.equipment = drop_pool.keys().get(0)
+	pickup.position = entity.position
 	entity.add_sibling(pickup)
