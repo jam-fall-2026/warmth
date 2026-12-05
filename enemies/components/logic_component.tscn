@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://bpg02cpoyve5r"]
+
+[sub_resource type="GDScript" id="GDScript_vkwb1"]
+script/source = "extends Node
+
+var is_on_knockback: bool = false
+"
+
+[node name="LogicComponent" type="Node" unique_id=714718553]
+script = SubResource("GDScript_vkwb1")

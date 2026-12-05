@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://cgc4kueuiptt2"]
+
+[ext_resource type="Script" uid="uid://ltfdnd2tach2" path="res://enemies/components/melee_attack_component.gd" id="1_o0sok"]
+
+[node name="MeleeAttackComponent" type="Node" unique_id=1896419177]
+script = ExtResource("1_o0sok")
+
+[node name="Timer" type="Timer" parent="." unique_id=154995883]
+process_callback = 0
+one_shot = true
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
