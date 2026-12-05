@@ -2,13 +2,22 @@ class_name Equipment
 extends Resource
 
 enum Type {
+	NONE,
 	COAT,
 	BOOT,
 	GLOVE,
 }
 
+enum Rarity {
+	NONE,
+	COMMON,
+	UNCOMMON,
+	RARE
+}
+
 @export var name: String
 @export var type: Type
+@export var rarity: Rarity
 @export var scene: PackedScene
 
 @export_range(0, 100, 1, "or_greater", "suffix:hp") var hp_bonus: int
