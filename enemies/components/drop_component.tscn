@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://r13cv2b4evx5"]
+
+[ext_resource type="Script" uid="uid://cmpu8yi3kjnam" path="res://enemies/components/drop_component.gd" id="1_skd23"]
+
+[node name="DropComponent" type="Node" unique_id=154322017]
+script = ExtResource("1_skd23")
