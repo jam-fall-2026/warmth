@@ -4,6 +4,7 @@ signal direction_changed(is_left: bool)
 
 @export var entity: CharacterBody2D
 @export var sprite: AnimatedSprite2D
+@export var hitbox: Area2D
 
 const DASH_ACCEL: float = 1000
 const TOP_SPEED: float = 3000
@@ -57,6 +58,12 @@ func _physics_process(_delta: float) -> void:
 	
 	entity.move_and_slide()
 
+func _on_hitbox_body_entered(body: Node2D) -> void:
+	Stats.hp -= body.damage
+	if body.is_in_group("projectile"):
+		body.queue_free()
+	print(Stats.hp)
+
 func _input(event: InputEvent) -> void:
 	if event is InputEventKey and event.pressed:
 		match event.keycode:
@@ -66,7 +73,6 @@ func _input(event: InputEvent) -> void:
 					is_dash_on_cooldown = true
 					await get_tree().create_timer(1).timeout
 					is_dash_on_cooldown = false
-
 
 func _set_is_facing_left(value: bool) -> void:
 	if is_facing_left != value:

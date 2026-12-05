@@ -4,6 +4,7 @@ const LIFETIME: int = 2
 
 var trajectory: Vector2
 var speed: int
+var damage: int = 0
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:

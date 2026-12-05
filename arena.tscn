@@ -32,11 +32,11 @@ z_index = -1
 
 [node name="Player" parent="." unique_id=2128749929 instance=ExtResource("2_27ga2")]
 
-[node name="FootSoldier" parent="." unique_id=1698442801 instance=ExtResource("3_27ga2")]
+[node name="FootSoldier" parent="." unique_id=1698442801 groups=["enemy"] instance=ExtResource("3_27ga2")]
 visible = false
 collision_layer = 0
 
-[node name="RangedFella" parent="." unique_id=165997347 instance=ExtResource("5_fu4bq")]
+[node name="RangedFella" parent="." unique_id=165997347 groups=["enemy"] instance=ExtResource("5_fu4bq")]
 collision_layer = 0
 
 [node name="Pickup" parent="." unique_id=16526876 instance=ExtResource("5_sbb53")]

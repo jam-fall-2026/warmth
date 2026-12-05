@@ -4,7 +4,7 @@ extends Node
 @export var projectile: PackedScene
 @export var projectile_speed: float = 250
 @export var cooldown: float = 1
-@export var damage: int
+@export var damage: int = 1
 
 var is_on_cooldown: bool = true
 
@@ -19,6 +19,7 @@ func _physics_process(_delta: float) -> void:
 		snowball.position = entity.position
 		snowball.trajectory = distance.normalized()
 		snowball.speed = projectile_speed
+		snowball.damage = damage
 		
 		is_on_cooldown = true
 		$Timer.start(cooldown)
