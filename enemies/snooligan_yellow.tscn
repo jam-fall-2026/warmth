@@ -18,11 +18,49 @@
 [sub_resource type="CircleShape2D" id="CircleShape2D_cog0x"]
 radius = 60.0
 
+[sub_resource type="Animation" id="Animation_h1osy"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [-0.08726646]
+}
+
+[sub_resource type="Animation" id="Animation_7hpfe"]
+resource_name = "wobble"
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [-0.2617994, 0.17453292]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_males"]
+_data = {
+&"RESET": SubResource("Animation_h1osy"),
+&"wobble": SubResource("Animation_7hpfe")
+}
+
 [node name="RangedFella" type="CharacterBody2D" unique_id=165997347]
 collision_layer = 4
 collision_mask = 4
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=2099429679]
+rotation = -0.08726646
 texture = ExtResource("1_nviws")
 offset = Vector2(0, -50)
 script = ExtResource("2_wddyk")
@@ -56,3 +94,8 @@ drop_pool = Array[ExtResource("8_775tx")]([ExtResource("9_t6q0s"), ExtResource("
 [node name="EnemyThermometer" parent="." unique_id=750961289 node_paths=PackedStringArray("health_component") instance=ExtResource("10_2lvs0")]
 position = Vector2(0, -216)
 health_component = NodePath("../HealthComponent")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=420140183]
+libraries/ = SubResource("AnimationLibrary_males")
+autoplay = &"wobble"
+speed_scale = 4.0
