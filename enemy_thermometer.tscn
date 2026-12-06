@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://cq50u1la654w1"]
+
+[ext_resource type="Script" uid="uid://c578mtj12uch0" path="res://enemy_thermometer.gd" id="1_bhru2"]
+[ext_resource type="Texture2D" uid="uid://yi5p368rqjsf" path="res://ui/enemy_thermometer_outer.png" id="1_h6cvf"]
+[ext_resource type="Texture2D" uid="uid://sv12fdxb57wb" path="res://ui/enemy_thermometer_inner.png" id="2_bhru2"]
+
+[node name="EnemyThermometer" type="Node2D" unique_id=750961289]
+script = ExtResource("1_bhru2")
+
+[node name="Bar" type="TextureProgressBar" parent="." unique_id=1730325671]
+custom_minimum_size = Vector2(100, 56)
+custom_maximum_size = Vector2(500, 56)
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -50.0
+offset_top = -28.0
+offset_right = 50.0
+offset_bottom = 28.0
+grow_horizontal = 2
+grow_vertical = 2
+max_value = 1.0
+step = 0.0
+value = 1.0
+fill_mode = 1
+nine_patch_stretch = true
+stretch_margin_left = 16
+stretch_margin_top = 22
+stretch_margin_right = 56
+stretch_margin_bottom = 22
+texture_under = ExtResource("1_h6cvf")
+texture_progress = ExtResource("2_bhru2")
+tint_progress = Color(0.3372549, 0.654902, 0.89411765, 1)
