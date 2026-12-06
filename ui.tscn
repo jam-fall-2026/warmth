@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://by238hkugf2qg" path="res://ui.gd" id="1_m6e0p"]
 [ext_resource type="Texture2D" uid="uid://c37pqyeb68sdb" path="res://ui/thermometer_outer.png" id="2_27fn8"]
 [ext_resource type="Texture2D" uid="uid://bbsj8neji3bcm" path="res://ui/thermometer_inner.png" id="3_nltto"]
+[ext_resource type="FontFile" uid="uid://bb3v5b8rayoqj" path="res://schoolbell.ttf" id="4_nltto"]
 
 [sub_resource type="Gradient" id="Gradient_35c7g"]
 offsets = PackedFloat32Array(0.6, 1)
@@ -39,7 +40,7 @@ theme_override_constants/margin_bottom = 64
 
 [node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer" unique_id=1278667394]
 layout_mode = 2
-theme_override_constants/separation = 8
+theme_override_constants/separation = 32
 
 [node name="HpBar" type="TextureProgressBar" parent="MarginContainer/HBoxContainer" unique_id=1875069401]
 custom_minimum_size = Vector2(177, 0)
@@ -54,3 +55,13 @@ stretch_margin_right = 75
 stretch_margin_bottom = 169
 texture_under = ExtResource("2_27fn8")
 texture_progress = ExtResource("3_nltto")
+
+[node name="Label" type="Label" parent="MarginContainer/HBoxContainer" unique_id=1852503631]
+layout_mode = 2
+size_flags_vertical = 8
+theme_override_colors/font_color = Color(0.96862745, 0.36078432, 0.14117648, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 18
+theme_override_fonts/font = ExtResource("4_nltto")
+theme_override_font_sizes/font_size = 128
+text = "HEAT"
