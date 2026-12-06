@@ -10,19 +10,26 @@ extends Node
 
 
 func trigger() -> void:
-	if not drop_pool.is_empty() and randf() <= drop_chance:
-		var weights: Array[float]
+	if not drop_pool.is_empty() and randf() <= drop_chance * 4:
+		var equipment: Equipment
 		
-		for equipment in drop_pool:
-			var weight: float
-			match equipment.rarity:
-				Equipment.Rarity.COMMON: weight = common_chance
-				Equipment.Rarity.UNCOMMON: weight = uncommon_chance
-				Equipment.Rarity.RARE: weight = rare_chance
-			weights.append(weight)
+		if randf() < 0.05:
+			equipment = preload("uid://p8s4irsdhjqd")
+		else:
+			var weights: Array[float]
+			
+			for drop in drop_pool:
+				var weight: float
+				match drop.rarity:
+					Equipment.Rarity.COMMON: weight = common_chance
+					Equipment.Rarity.UNCOMMON: weight = uncommon_chance
+					Equipment.Rarity.RARE: weight = rare_chance
+				weights.append(weight)
+			
+			var rng := RandomNumberGenerator.new()
+			equipment = drop_pool.get(rng.rand_weighted(weights))
 		
-		var rng := RandomNumberGenerator.new()
 		var pickup := preload("uid://bx67t0qdrebpe").instantiate()
-		pickup.equipment = drop_pool.get(rng.rand_weighted(weights))
+		pickup.equipment = equipment
 		pickup.position = entity.position
 		entity.add_sibling(pickup)

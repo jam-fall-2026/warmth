@@ -20,7 +20,7 @@ var _score: int
 
 func apply(equipment: Equipment) -> void:
 	max_hp += equipment.hp_bonus
-	hp += equipment.hp_bonus
+	hp += equipment.hp_bonus + equipment.heal
 	accel *= equipment.accel_mult
 	power *= equipment.power_mult
 	

@@ -14,6 +14,7 @@ func _ready() -> void:
 		Equipment.Type.COAT: sprite.texture = preload("uid://cxr8oav62ut8k")
 		Equipment.Type.SHOE: sprite.texture = preload("uid://b2lywhw20licl")
 		Equipment.Type.GLOVE: sprite.texture = preload("uid://dv4lxdmidbua6")
+		Equipment.Type.COCOA: sprite.texture = preload("uid://co1wi0yfrrkyy")
 	popup.get_node("ItemDescriptionText").text = equipment.description
 	popup.get_node("ItemDescriptionBackground").modulate = BRIGHT_RARITY_COLORS[equipment.rarity]
 	popup.get_node("RarityText").text = Equipment.Rarity.keys()[equipment.rarity]

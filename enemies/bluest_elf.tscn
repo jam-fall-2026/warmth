@@ -30,7 +30,7 @@ shape = SubResource("CircleShape2D_yr4l5")
 
 [node name="WalkComponent" parent="." unique_id=1773259643 node_paths=PackedStringArray("entity", "sprite") instance=ExtResource("2_qwsxr")]
 entity = NodePath("..")
-speed = 500.0
+speed = 2000.0
 sprite = NodePath("../Sprite2D")
 
 [node name="MeleeAttackComponent" parent="." unique_id=1896419177 node_paths=PackedStringArray("entity") instance=ExtResource("3_dodmw")]
@@ -44,7 +44,7 @@ max_hp = 30
 
 [node name="DropComponent" parent="." unique_id=154322017 node_paths=PackedStringArray("entity") instance=ExtResource("5_bix2w")]
 entity = NodePath("..")
-uncommon_chance = 1.0
+common_chance = 0.0
 rare_chance = 1.0
 drop_pool = Array[ExtResource("6_q8m0q")]([ExtResource("7_q8m0q"), ExtResource("8_las83"), ExtResource("9_vlajt"), ExtResource("10_d1b5t"), ExtResource("11_g535h"), ExtResource("7_las83")])
 

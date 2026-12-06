@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="Equipment" format=3 uid="uid://p8s4irsdhjqd"]
+
+[ext_resource type="Script" uid="uid://cuohepi54k8cg" path="res://equipment/equipment.gd" id="1_mkl22"]
+
+[resource]
+script = ExtResource("1_mkl22")
+name = "Cocoa"
+type = 4
+rarity = 2
+description = "Hot cocoa warms you up!"
+heal = 3
+hp_bonus = 0
+metadata/_custom_type_script = "uid://cuohepi54k8cg"

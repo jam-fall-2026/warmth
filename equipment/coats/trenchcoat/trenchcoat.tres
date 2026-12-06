@@ -7,6 +7,7 @@
 script = ExtResource("1_hn2eq")
 name = "Trenchcoat"
 type = 1
+rarity = 3
 description = "+1 HP, shoot bullets"
 scene = ExtResource("1_56e7c")
 metadata/_custom_type_script = "uid://cuohepi54k8cg"

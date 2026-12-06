@@ -7,6 +7,7 @@
 script = ExtResource("2_cyrfk")
 name = "Santa's Pullover"
 type = 1
+rarity = 2
 description = "Santa's Pullover - +1 HP, +1 HP every 5 sec"
 scene = ExtResource("1_ek4wl")
 metadata/_custom_type_script = "uid://cuohepi54k8cg"

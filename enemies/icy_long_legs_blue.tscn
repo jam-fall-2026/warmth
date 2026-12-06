@@ -13,6 +13,7 @@
 [ext_resource type="Resource" uid="uid://be8c8av87hs4y" path="res://equipment/coats/rain/rain.tres" id="9_ur84q"]
 [ext_resource type="Resource" uid="uid://c4w1eth574l22" path="res://equipment/coats/punk/punk.tres" id="10_kt7md"]
 [ext_resource type="Resource" uid="uid://b8xnpkixjuoso" path="res://equipment/coats/lab/lab.tres" id="11_d88r3"]
+[ext_resource type="Resource" uid="uid://b85bb5coc7ymc" path="res://equipment/coats/trenchcoat/trenchcoat.tres" id="13_vgkei"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_g6s2r"]
 radius = 100.0
@@ -50,8 +51,8 @@ entity = NodePath("..")
 drop_chance = 0.5
 common_chance = 0.5
 uncommon_chance = 1.0
-rare_chance = 0.05
-drop_pool = Array[ExtResource("6_gsygg")]([ExtResource("7_gsygg"), ExtResource("8_vgkei"), ExtResource("9_ur84q"), ExtResource("10_kt7md"), ExtResource("11_d88r3"), ExtResource("7_vgkei")])
+rare_chance = 0.1
+drop_pool = Array[ExtResource("6_gsygg")]([ExtResource("7_gsygg"), ExtResource("8_vgkei"), ExtResource("9_ur84q"), ExtResource("10_kt7md"), ExtResource("11_d88r3"), ExtResource("7_vgkei"), ExtResource("13_vgkei")])
 
 [node name="EnemyThermometer" parent="." unique_id=750961289 node_paths=PackedStringArray("health_component") instance=ExtResource("8_ur84q")]
 position = Vector2(-1, -316)

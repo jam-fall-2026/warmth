@@ -36,6 +36,7 @@ func start_timer(timer: Timer, curve: Curve) -> void:
 
 
 func _on_bluest_elf_timer_timeout() -> void:
+	spawn("uid://udkpadjidlhy")
 	start_timer(bluest_elf_timer, bluest_elf_timer_curve)
 
 
