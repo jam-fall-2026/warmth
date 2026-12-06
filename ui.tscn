@@ -65,3 +65,43 @@ theme_override_constants/outline_size = 18
 theme_override_fonts/font = ExtResource("4_nltto")
 theme_override_font_sizes/font_size = 128
 text = "HEAT POINTS"
+
+[node name="Score" type="Control" parent="MarginContainer" unique_id=47549794]
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 0
+
+[node name="Label" type="Label" parent="MarginContainer/Score" unique_id=1240869735]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -308.0
+offset_bottom = 176.0
+grow_horizontal = 0
+size_flags_horizontal = 8
+size_flags_vertical = 0
+theme_override_colors/font_color = Color(0.94985753, 0.7254432, 0.2988457, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 24
+theme_override_fonts/font = ExtResource("4_nltto")
+theme_override_font_sizes/font_size = 128
+text = "SCORE"
+
+[node name="Total" type="Label" parent="MarginContainer/Score" unique_id=320874703]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -1292.0
+offset_top = 68.0
+offset_bottom = 595.0
+grow_horizontal = 0
+size_flags_horizontal = 8
+theme_override_colors/font_color = Color(0.9490196, 0.7254902, 0.29803923, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 24
+theme_override_fonts/font = ExtResource("4_nltto")
+theme_override_font_sizes/font_size = 384
+text = "0"
+horizontal_alignment = 2

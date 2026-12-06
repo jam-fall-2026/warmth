@@ -2,6 +2,7 @@ extends Node
 
 signal hp_changed(value: int)
 signal max_hp_changed(value: int)
+signal score_added(add: int, total: int)
 
 const BASE_MAX_HP = 10
 const BASE_ACCEL = 22
@@ -13,6 +14,8 @@ var accel = BASE_ACCEL
 var boots: Equipment
 var gloves: Equipment
 var coats: Array[Equipment]
+
+var _score: int
 
 
 func apply(equipment: Equipment) -> void:
@@ -31,3 +34,7 @@ func _set_hp(hp_value : int) -> void:
 func _set_max_hp(max_hp_value : int) -> void:
 	max_hp = max_hp_value
 	max_hp_changed.emit(max_hp_value)
+
+func add_score(amount: int) -> void:
+	_score += amount
+	score_added.emit(amount, _score)
