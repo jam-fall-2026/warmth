@@ -3,12 +3,9 @@
 [ext_resource type="PackedScene" uid="uid://bb3snf5bw0dqo" path="res://snow_background.tscn" id="1_27ga2"]
 [ext_resource type="PackedScene" uid="uid://sc6b6rt404gw" path="res://ui.tscn" id="1_pbtuc"]
 [ext_resource type="PackedScene" uid="uid://crdqi73uiu4aw" path="res://player/player.tscn" id="2_27ga2"]
-[ext_resource type="PackedScene" uid="uid://b48korhpkuxjt" path="res://enemies/foot_soldier.tscn" id="3_27ga2"]
 [ext_resource type="Shader" uid="uid://c5c0m8b1tnjtv" path="res://wobble.gdshader" id="4_h0wof"]
 [ext_resource type="PackedScene" uid="uid://bhi1cxdjbdx8m" path="res://equipment/coats/heated_coat/heated_coat.tscn" id="5_35c7g"]
-[ext_resource type="PackedScene" uid="uid://cmkdqcdxcpyap" path="res://enemies/ranged_fella.tscn" id="5_fu4bq"]
-[ext_resource type="PackedScene" uid="uid://bx67t0qdrebpe" path="res://pickup/pickup.tscn" id="5_sbb53"]
-[ext_resource type="Resource" uid="uid://btfiga1wuu7km" path="res://equipment/shoes/running_shoes/running_shoes.tres" id="6_sbb53"]
+[ext_resource type="Texture2D" uid="uid://cbath5ss5sjma" path="res://equipment/coats/snow.png" id="7_uvldv"]
 [ext_resource type="Texture2D" uid="uid://b7gcjn3x3vn8t" path="res://cliff.png" id="10_n068f"]
 [ext_resource type="PackedScene" uid="uid://ba0b2lu48qswp" path="res://enemy_spawner.tscn" id="11_g8a64"]
 
@@ -26,6 +23,24 @@ texture_margin_right = 76.0
 texture_margin_bottom = 22.0
 axis_stretch_horizontal = 2
 axis_stretch_vertical = 2
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_1s3fb"]
+particles_animation = true
+particles_anim_h_frames = 4
+particles_anim_v_frames = 1
+particles_anim_loop = false
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_w3v2p"]
+particle_flag_disable_z = true
+emission_shape = 3
+emission_box_extents = Vector3(2000, 1200, 1)
+direction = Vector3(-1, 1, 0)
+spread = 22.5
+initial_velocity_min = 500.0
+initial_velocity_max = 1000.0
+gravity = Vector3(0, 0, 0)
+color = Color(0.9123221, 0.94744915, 0.9451662, 1)
+anim_offset_max = 1.0
 
 [sub_resource type="Curve" id="Curve_g8a64"]
 _limits = [0.0, 10.0, 0.0, 1.0]
@@ -77,25 +92,12 @@ z_index = -1
 [node name="HeatedCoat" parent="Player" unique_id=694292350 node_paths=PackedStringArray("entity") instance=ExtResource("5_35c7g")]
 entity = NodePath("..")
 
-[node name="FootSoldier" parent="." unique_id=1698442801 groups=["enemy"] instance=ExtResource("3_27ga2")]
-position = Vector2(1000, 0)
-
-[node name="Pickup" parent="." unique_id=16526876 instance=ExtResource("5_sbb53")]
-position = Vector2(1345, -22)
-collision_mask = 0
-equipment = ExtResource("6_sbb53")
-
-[node name="RangedFella" parent="." unique_id=165997347 groups=["enemy"] instance=ExtResource("5_fu4bq")]
-position = Vector2(0, 1000)
-
-[node name="RangedFella2" parent="." unique_id=1326745360 groups=["enemy"] instance=ExtResource("5_fu4bq")]
-position = Vector2(200, 1000)
-
-[node name="RangedFella3" parent="." unique_id=1928084962 groups=["enemy"] instance=ExtResource("5_fu4bq")]
-position = Vector2(400, 1000)
-
-[node name="RangedFella4" parent="." unique_id=1726499940 groups=["enemy"] instance=ExtResource("5_fu4bq")]
-position = Vector2(600, 1000)
+[node name="GPUParticles2D" type="GPUParticles2D" parent="Player" unique_id=1170992659]
+material = SubResource("CanvasItemMaterial_1s3fb")
+position = Vector2(162, -308)
+amount = 64
+texture = ExtResource("7_uvldv")
+process_material = SubResource("ParticleProcessMaterial_w3v2p")
 
 [node name="EnemySpawner" parent="." unique_id=1154677247 node_paths=PackedStringArray("player") instance=ExtResource("11_g8a64")]
 player = NodePath("../Player")
