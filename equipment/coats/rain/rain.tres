@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Equipment" format=3 uid="uid://be8c8av87hs4y"]
+
+[ext_resource type="Script" uid="uid://cuohepi54k8cg" path="res://equipment/equipment.gd" id="1_vxogl"]
+
+[resource]
+script = ExtResource("1_vxogl")
+name = "Raincoat"
+type = 1
+rarity = 2
+metadata/_custom_type_script = "uid://cuohepi54k8cg"

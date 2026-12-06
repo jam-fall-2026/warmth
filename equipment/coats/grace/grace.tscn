@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://copxhiul8qmll"]
+
+[ext_resource type="Script" uid="uid://wjy0dlih6axi" path="res://equipment/equipment_node.gd" id="1_inv3c"]
+[ext_resource type="Texture2D" uid="uid://c10u6gd6iqeb7" path="res://equipment/coats/grace/left.png" id="3_ojxgb"]
+[ext_resource type="Texture2D" uid="uid://s5xpd1frwdoj" path="res://equipment/coats/grace/right.png" id="4_6rto6"]
+
+[node name="Grace" type="Node2D" unique_id=1418278005]
+script = ExtResource("1_inv3c")
+metadata/_custom_type_script = "uid://wjy0dlih6axi"
+
+[node name="Left" type="Sprite2D" parent="." unique_id=797299325]
+position = Vector2(-19, -54)
+texture = ExtResource("3_ojxgb")
+offset = Vector2(0, -250)
+
+[node name="Right" type="Sprite2D" parent="." unique_id=259158823]
+position = Vector2(77, -89)
+texture = ExtResource("4_6rto6")
+offset = Vector2(0, -250)

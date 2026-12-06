@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://dm7c77st5vua5"]
+
+[ext_resource type="Script" uid="uid://wjy0dlih6axi" path="res://equipment/equipment_node.gd" id="1_pipvh"]
+[ext_resource type="Texture2D" uid="uid://07norn6rgugf" path="res://equipment/coats/punk/left.png" id="3_qg8pd"]
+[ext_resource type="Texture2D" uid="uid://ci1etyj48y03q" path="res://equipment/coats/punk/right.png" id="4_lihp6"]
+
+[node name="Punk" type="Node2D" unique_id=1418278005]
+script = ExtResource("1_pipvh")
+metadata/_custom_type_script = "uid://wjy0dlih6axi"
+
+[node name="Left" type="Sprite2D" parent="." unique_id=797299325]
+position = Vector2(-29, -19)
+texture = ExtResource("3_qg8pd")
+offset = Vector2(0, -250)
+
+[node name="Right" type="Sprite2D" parent="." unique_id=259158823]
+position = Vector2(79, -83)
+texture = ExtResource("4_lihp6")
+offset = Vector2(0, -250)

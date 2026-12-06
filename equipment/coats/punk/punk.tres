@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Equipment" format=3 uid="uid://c4w1eth574l22"]
+
+[ext_resource type="Script" uid="uid://cuohepi54k8cg" path="res://equipment/equipment.gd" id="1_gkd0c"]
+
+[resource]
+script = ExtResource("1_gkd0c")
+name = "Punk Jacket"
+type = 1
+rarity = 2
+metadata/_custom_type_script = "uid://cuohepi54k8cg"

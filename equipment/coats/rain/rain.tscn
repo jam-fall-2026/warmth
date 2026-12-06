@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://dijhdvwjauaip"]
+
+[ext_resource type="Script" uid="uid://wjy0dlih6axi" path="res://equipment/equipment_node.gd" id="1_plenc"]
+[ext_resource type="Texture2D" uid="uid://ds2j3ssvcpgiu" path="res://equipment/coats/rain/left.png" id="3_rby6n"]
+[ext_resource type="Texture2D" uid="uid://d3t12s0cn8eya" path="res://equipment/coats/rain/right.png" id="4_4hfp4"]
+
+[node name="Rain" type="Node2D" unique_id=1418278005]
+script = ExtResource("1_plenc")
+metadata/_custom_type_script = "uid://wjy0dlih6axi"
+
+[node name="Left" type="Sprite2D" parent="." unique_id=797299325]
+position = Vector2(-17, -41)
+texture = ExtResource("3_rby6n")
+offset = Vector2(0, -250)
+
+[node name="Right" type="Sprite2D" parent="." unique_id=259158823]
+position = Vector2(85, -45)
+texture = ExtResource("4_4hfp4")
+offset = Vector2(0, -250)

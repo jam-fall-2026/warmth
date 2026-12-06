@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://cd2euar2r2bb0"]
+
+[ext_resource type="Script" uid="uid://wjy0dlih6axi" path="res://equipment/equipment_node.gd" id="1_t118w"]
+[ext_resource type="Texture2D" uid="uid://epho75c38mxn" path="res://equipment/coats/june/left.png" id="2_w4tbw"]
+[ext_resource type="Texture2D" uid="uid://b4mfdxym5ysj0" path="res://equipment/coats/june/right.png" id="3_colo3"]
+
+[node name="June" type="Node2D" unique_id=1418278005]
+script = ExtResource("1_t118w")
+metadata/_custom_type_script = "uid://wjy0dlih6axi"
+
+[node name="Left" type="Sprite2D" parent="." unique_id=797299325]
+position = Vector2(-20, -63)
+texture = ExtResource("2_w4tbw")
+offset = Vector2(0, -250)
+
+[node name="Right" type="Sprite2D" parent="." unique_id=259158823]
+position = Vector2(69, -86)
+texture = ExtResource("3_colo3")
+offset = Vector2(0, -250)

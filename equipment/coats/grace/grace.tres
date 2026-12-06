@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="Equipment" format=3 uid="uid://bmum575m5l7ef"]
+
+[ext_resource type="Script" uid="uid://cuohepi54k8cg" path="res://equipment/equipment.gd" id="1_ug3dp"]
+
+[resource]
+script = ExtResource("1_ug3dp")
+name = "Grace's Sweater"
+type = 1
+rarity = 3
+description = "+10 HP"
+metadata/_custom_type_script = "uid://cuohepi54k8cg"

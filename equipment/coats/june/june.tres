@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Equipment" format=3 uid="uid://cm1t7hsrdtiay"]
+
+[ext_resource type="Script" uid="uid://cuohepi54k8cg" path="res://equipment/equipment.gd" id="1_qd1sv"]
+
+[resource]
+script = ExtResource("1_qd1sv")
+name = "June's Jacket"
+type = 1
+rarity = 3
+description = "2x Power"
+power_mult = 2.0
+metadata/_custom_type_script = "uid://cuohepi54k8cg"
