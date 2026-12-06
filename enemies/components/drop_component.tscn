@@ -4,4 +4,3 @@
 
 [node name="DropComponent" type="Node" unique_id=154322017]
 script = ExtResource("1_skd23")
-drop_chance = 0.636

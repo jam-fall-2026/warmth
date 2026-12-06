@@ -2,15 +2,28 @@ extends Node
 
 @export var entity: Node2D
 
-@export_range(0, 1) var drop_chance: float
-@export var drop_pool: Dictionary[Equipment, float]
+@export_range(0, 1) var drop_chance: float = 1
+@export_range(0, 1) var common_chance: float = 1
+@export_range(0, 1) var uncommon_chance: float = 1
+@export_range(0, 1) var rare_chance: float = 1
+@export var drop_pool: Array[Equipment]
 
 
 func trigger() -> void:
 	if randf() <= drop_chance:
+		var weights: Array[float]
+		
+		for equipment in drop_pool:
+			var weight: float
+			match equipment.rarity:
+				Equipment.Rarity.COMMON: weight = 1 * common_chance
+				Equipment.Rarity.UNCOMMON: weight = 0.5 * uncommon_chance
+				Equipment.Rarity.RARE: weight = 0.25 * rare_chance
+			weights.append(weight)
+		
 		var rng := RandomNumberGenerator.new()
-		rng.rand_weighted(drop_pool.values())
+		rng.rand_weighted(weights)
 		var pickup := preload("uid://bx67t0qdrebpe").instantiate()
-		pickup.equipment = drop_pool.keys().get(0)
+		pickup.equipment = drop_pool.get(0)
 		pickup.position = entity.position
 		entity.add_sibling(pickup)
