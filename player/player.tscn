@@ -128,7 +128,6 @@ hitbox = NodePath("../Hitbox")
 ice_sprite = NodePath("../Sprite/Ice")
 
 [node name="PickupArea" parent="." unique_id=709601202 node_paths=PackedStringArray("entity") instance=ExtResource("3_g1dw6")]
-collision_layer = 0
 entity = NodePath("..")
 
 [node name="RewardTimer" type="Timer" parent="." unique_id=1027745265]

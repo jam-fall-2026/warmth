@@ -4,8 +4,9 @@
 [ext_resource type="PackedScene" uid="uid://sc6b6rt404gw" path="res://ui.tscn" id="1_pbtuc"]
 [ext_resource type="PackedScene" uid="uid://crdqi73uiu4aw" path="res://player/player.tscn" id="2_27ga2"]
 [ext_resource type="Shader" uid="uid://c5c0m8b1tnjtv" path="res://wobble.gdshader" id="4_h0wof"]
-[ext_resource type="PackedScene" uid="uid://bhi1cxdjbdx8m" path="res://equipment/coats/heated_coat/heated_coat.tscn" id="5_35c7g"]
+[ext_resource type="PackedScene" uid="uid://bx67t0qdrebpe" path="res://pickup/pickup.tscn" id="5_sbb53"]
 [ext_resource type="Texture2D" uid="uid://cbath5ss5sjma" path="res://equipment/coats/snow.png" id="7_uvldv"]
+[ext_resource type="Resource" uid="uid://d4ih87m7pxwtv" path="res://equipment/coats/heated_coat/heated_coat.tres" id="9_35c7g"]
 [ext_resource type="Texture2D" uid="uid://b7gcjn3x3vn8t" path="res://cliff.png" id="10_n068f"]
 [ext_resource type="PackedScene" uid="uid://ba0b2lu48qswp" path="res://enemy_spawner.tscn" id="11_g8a64"]
 
@@ -89,9 +90,6 @@ z_index = -1
 
 [node name="Player" parent="." unique_id=2128749929 instance=ExtResource("2_27ga2")]
 
-[node name="HeatedCoat" parent="Player" unique_id=694292350 node_paths=PackedStringArray("entity") instance=ExtResource("5_35c7g")]
-entity = NodePath("..")
-
 [node name="GPUParticles2D" type="GPUParticles2D" parent="Player" unique_id=1170992659]
 material = SubResource("CanvasItemMaterial_1s3fb")
 position = Vector2(162, -308)
@@ -103,3 +101,7 @@ process_material = SubResource("ParticleProcessMaterial_w3v2p")
 player = NodePath("../Player")
 snooligan_timer_curve = SubResource("Curve_g8a64")
 icy_long_legs_timer_curve = SubResource("Curve_uvldv")
+
+[node name="Pickup" parent="." unique_id=16526876 instance=ExtResource("5_sbb53")]
+position = Vector2(587, -115)
+equipment = ExtResource("9_35c7g")
