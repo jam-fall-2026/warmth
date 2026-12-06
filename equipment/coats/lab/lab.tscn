@@ -9,6 +9,7 @@ script = ExtResource("1_w1fbi")
 metadata/_custom_type_script = "uid://wjy0dlih6axi"
 
 [node name="Left" type="Sprite2D" parent="." unique_id=797299325]
+z_index = -1
 position = Vector2(-16, -55)
 texture = ExtResource("3_iuuyp")
 offset = Vector2(0, -250)

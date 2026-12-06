@@ -14,8 +14,7 @@ func _unhandled_key_input(event: InputEvent) -> void:
 			var node = equipment.scene.instantiate()
 			node.entity = entity
 			if equipment.type == Equipment.Type.COAT:
-				node.pad((Stats.coats.size() - 1) * 24)
-				node.z_index = Stats.coats.size()
+				node.pad(Stats.coats.size() * 24)
 			elif equipment.type == Equipment.Type.SHOE and Stats.boots:
 				Stats.unapply(Stats.boots)
 				var dropped_pickup := preload("uid://bx67t0qdrebpe").instantiate()

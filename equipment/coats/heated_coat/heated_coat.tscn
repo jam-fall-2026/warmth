@@ -147,6 +147,7 @@ _data = {
 script = ExtResource("1_pq7au")
 
 [node name="Left" type="Sprite2D" parent="." unique_id=193339370]
+z_index = -1
 position = Vector2(-60, -74)
 texture = ExtResource("2_m1t2p")
 offset = Vector2(0, -250)
@@ -158,13 +159,13 @@ offset = Vector2(0, -250)
 
 [node name="RedRing" type="Sprite2D" parent="." unique_id=765106746]
 modulate = Color(1, 1, 1, 0)
-z_index = -1
+z_index = -2
 scale = Vector2(1e-05, 1e-05)
 texture = ExtResource("2_qlh5f")
 
 [node name="RedCircle" type="Sprite2D" parent="." unique_id=1803818617]
 modulate = Color(1, 1, 1, 0.39215687)
-z_index = -1
+z_index = -2
 scale = Vector2(1e-05, 1e-05)
 texture = ExtResource("3_yt0k5")
 

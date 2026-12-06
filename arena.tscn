@@ -86,7 +86,7 @@ build_mode = 1
 polygon = PackedVector2Array(-10244, -7228, 10240, -7221, 10240, 7643, -10245, 7642)
 
 [node name="SnowBackground" parent="." unique_id=1330086100 instance=ExtResource("1_27ga2")]
-z_index = -1
+z_index = -2
 
 [node name="Player" parent="." unique_id=2128749929 instance=ExtResource("2_27ga2")]
 
