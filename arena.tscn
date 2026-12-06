@@ -9,12 +9,22 @@
 [ext_resource type="PackedScene" uid="uid://cmkdqcdxcpyap" path="res://enemies/ranged_fella.tscn" id="5_fu4bq"]
 [ext_resource type="PackedScene" uid="uid://bx67t0qdrebpe" path="res://pickup/pickup.tscn" id="5_sbb53"]
 [ext_resource type="Resource" uid="uid://btfiga1wuu7km" path="res://equipment/shoes/running_shoes/running_shoes.tres" id="6_sbb53"]
+[ext_resource type="Texture2D" uid="uid://b7gcjn3x3vn8t" path="res://cliff.png" id="10_n068f"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_4xgjc"]
 shader = ExtResource("4_h0wof")
 shader_parameter/amplitude = 2.0
 shader_parameter/noise_scale = 320.0
 shader_parameter/noise_speed = 10.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_4xgjc"]
+texture = ExtResource("10_n068f")
+texture_margin_left = 79.0
+texture_margin_top = 797.0
+texture_margin_right = 76.0
+texture_margin_bottom = 22.0
+axis_stretch_horizontal = 2
+axis_stretch_vertical = 2
 
 [node name="Arena" type="Node2D" unique_id=1701602186]
 y_sort_enabled = true
@@ -30,6 +40,20 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+
+[node name="Bounds" type="StaticBody2D" parent="." unique_id=563263645]
+
+[node name="Cliff" type="Panel" parent="Bounds" unique_id=1789992279]
+z_index = -1
+offset_left = -10332.896
+offset_top = -8027.0
+offset_right = 10326.896
+offset_bottom = 7672.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_4xgjc")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Bounds" unique_id=2076940745]
+build_mode = 1
+polygon = PackedVector2Array(-10244, -7228, 10240, -7221, 10240, 7643, -10245, 7642)
 
 [node name="SnowBackground" parent="." unique_id=1330086100 instance=ExtResource("1_27ga2")]
 z_index = -1
