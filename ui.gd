@@ -2,6 +2,7 @@ extends CanvasLayer
 
 @onready var hp_bar: TextureProgressBar = $MarginContainer/HBoxContainer/HpBar
 @onready var score_total: Label = $MarginContainer/Score/Total
+@onready var score_total_pos: Vector2 = $MarginContainer/Score/Total.position
 
 
 func _ready() -> void:
@@ -15,3 +16,6 @@ func _ready() -> void:
 
 func on_score_added(amount: int, total: int) -> void:
 	score_total.text = str(total)
+	
+	score_total.position = score_total_pos + Vector2.from_angle(randf_range(0, TAU)) * 64
+	create_tween().tween_property(score_total, ^"position", score_total_pos, 0.1)

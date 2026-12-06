@@ -77,3 +77,7 @@ func _set_is_facing_left(value: bool) -> void:
 	if is_facing_left != value:
 		direction_changed.emit(value)
 	is_facing_left = value
+
+
+func _on_timeout() -> void:
+	pass # Replace with function body.
