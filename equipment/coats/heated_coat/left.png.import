@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://0g2vkxffcbrj"
-path="res://.godot/imported/xmas.png-7c296a97a5d5ad4c13f6158c45ba47fb.ctex"
+uid="uid://b15ivp3aajdgb"
+path="res://.godot/imported/left.png-44e4f895409e78a4aeb9191f2e32e551.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://equipment/coats/xmas/xmas.png"
-dest_files=["res://.godot/imported/xmas.png-7c296a97a5d5ad4c13f6158c45ba47fb.ctex"]
+source_file="res://equipment/coats/heated_coat/left.png"
+dest_files=["res://.godot/imported/left.png-44e4f895409e78a4aeb9191f2e32e551.ctex"]
 
 [params]
 

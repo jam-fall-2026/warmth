@@ -19,5 +19,10 @@ func _on_entity_frame_changed() -> void:
 		sprite.frame = entity_sprite.frame
 
 
+func pad(amount: float) -> void:
+	$Left.position.x -= amount
+	$Right.position.x += amount
+
+
 func _process(_delta: float) -> void:
 	scale.x = abs(scale.x) * (-1 if entity_sprite.flip_h else 1)

@@ -1,12 +1,23 @@
 [gd_scene format=3 uid="uid://cj1086jbf74dl"]
 
-[ext_resource type="Script" uid="uid://wjy0dlih6axi" path="res://equipment/equipment_node.gd" id="1_74ahl"]
-[ext_resource type="Texture2D" uid="uid://0g2vkxffcbrj" path="res://equipment/coats/xmas/xmas.png" id="2_pfeqs"]
+[ext_resource type="Script" uid="uid://x1emdnqjoidb" path="res://equipment/coats/xmas/xmas.gd" id="1_6gln4"]
+[ext_resource type="Texture2D" uid="uid://diqy0o1bcktio" path="res://equipment/coats/xmas/left.png" id="2_6gln4"]
+[ext_resource type="Texture2D" uid="uid://mhmc6y2qdvdo" path="res://equipment/coats/xmas/right.png" id="3_bdsft"]
 
 [node name="XmasCoat" type="Node2D" unique_id=2111385820]
-script = ExtResource("1_74ahl")
+script = ExtResource("1_6gln4")
 metadata/_custom_type_script = "uid://wjy0dlih6axi"
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=674929902]
-position = Vector2(60, -315)
-texture = ExtResource("2_pfeqs")
+[node name="Left" type="Sprite2D" parent="." unique_id=391434656]
+position = Vector2(-19, -304)
+texture = ExtResource("2_6gln4")
+
+[node name="Right" type="Sprite2D" parent="." unique_id=1715391449]
+position = Vector2(79, -315)
+texture = ExtResource("3_bdsft")
+
+[node name="Timer" type="Timer" parent="." unique_id=1538333926]
+wait_time = 5.0
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
