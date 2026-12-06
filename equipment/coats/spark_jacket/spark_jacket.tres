@@ -7,5 +7,8 @@
 script = ExtResource("2_bankt")
 name = "Spark Jacket"
 type = 1
+rarity = 2
+description = "Spark Jacket - +1 HP, 1.25× acceleration"
 scene = ExtResource("1_d54ef")
+accel_mult = 1.25
 metadata/_custom_type_script = "uid://cuohepi54k8cg"
