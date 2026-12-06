@@ -22,8 +22,7 @@ func trigger() -> void:
 			weights.append(weight)
 		
 		var rng := RandomNumberGenerator.new()
-		rng.rand_weighted(weights)
 		var pickup := preload("uid://bx67t0qdrebpe").instantiate()
-		pickup.equipment = drop_pool.get(0)
+		pickup.equipment = drop_pool.get(rng.rand_weighted(weights))
 		pickup.position = entity.position
 		entity.add_sibling(pickup)
