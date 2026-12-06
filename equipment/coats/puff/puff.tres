@@ -7,5 +7,6 @@ script = ExtResource("1_vpur7")
 name = "Puffer Coat"
 type = 1
 rarity = 2
+description = "Puffer Coat - +8 HP"
 hp_bonus = 8
 metadata/_custom_type_script = "uid://cuohepi54k8cg"

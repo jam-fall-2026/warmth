@@ -6,5 +6,7 @@
 script = ExtResource("1_88j7u")
 name = "Labcoat"
 type = 1
-rarity = 2
+rarity = 1
+description = "Labcoat - +1 HP, 1.1× power"
+power_mult = 1.1
 metadata/_custom_type_script = "uid://cuohepi54k8cg"

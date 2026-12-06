@@ -7,4 +7,5 @@ script = ExtResource("1_gkd0c")
 name = "Punk Jacket"
 type = 1
 rarity = 2
+description = "Punk Jacket - +1 HP, damage nearby enemies"
 metadata/_custom_type_script = "uid://cuohepi54k8cg"
