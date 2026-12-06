@@ -5,6 +5,7 @@ signal direction_changed(is_left: bool)
 @export var entity: CharacterBody2D
 @export var sprite: AnimatedSprite2D
 @export var hitbox: Area2D
+@export var ice_sprite: Node2D
 
 const DASH_ACCEL: float = 1000
 const TOP_SPEED: float = 3000
@@ -60,8 +61,13 @@ func _physics_process(_delta: float) -> void:
 
 func _on_hitbox_body_entered(body: Node2D) -> void:
 	Stats.hp -= body.damage
+	
 	if body.is_in_group("projectile"):
 		body.queue_free()
+	
+	if Stats.hp <= 0:
+		ice_sprite.visible = true
+		get_tree().paused = true
 
 func _input(event: InputEvent) -> void:
 	if event is InputEventKey and event.pressed:
