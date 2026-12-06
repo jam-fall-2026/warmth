@@ -4,8 +4,27 @@
 [ext_resource type="Texture2D" uid="uid://c37pqyeb68sdb" path="res://ui/thermometer_outer.png" id="2_27fn8"]
 [ext_resource type="Texture2D" uid="uid://bbsj8neji3bcm" path="res://ui/thermometer_inner.png" id="3_nltto"]
 
+[sub_resource type="Gradient" id="Gradient_35c7g"]
+offsets = PackedFloat32Array(0.6, 1)
+colors = PackedColorArray(1, 1, 1, 0, 1, 1, 1, 1)
+metadata/_snap_enabled = true
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_27fn8"]
+gradient = SubResource("Gradient_35c7g")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+metadata/_snap_enabled = true
+
 [node name="UI" type="CanvasLayer" unique_id=1324294834]
 script = ExtResource("1_m6e0p")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=156551624]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("GradientTexture2D_27fn8")
 
 [node name="MarginContainer" type="MarginContainer" parent="." unique_id=1986838416]
 anchors_preset = 15
