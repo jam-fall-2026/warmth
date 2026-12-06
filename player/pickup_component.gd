@@ -10,10 +10,23 @@ func _unhandled_key_input(event: InputEvent) -> void:
 			pickup.queue_free()
 			
 			var equipment := pickup.equipment
-			Stats.apply(equipment)
 			
 			var node = equipment.scene.instantiate()
 			node.entity = entity
 			if equipment.type == Equipment.Type.COAT:
 				node.scale.x = 1 + (Stats.coats.size() - 1) * 0.125
+			elif equipment.type == Equipment.Type.SHOE and Stats.boots:
+				Stats.unapply(Stats.boots)
+				var dropped_pickup := preload("uid://bx67t0qdrebpe").instantiate()
+				dropped_pickup.equipment = Stats.boots
+				dropped_pickup.position = entity.position
+				entity.add_sibling(dropped_pickup)
+			elif equipment.type == Equipment.Type.GLOVE and Stats.gloves:
+				Stats.unapply(Stats.gloves)
+				var dropped_pickup := preload("uid://bx67t0qdrebpe").instantiate()
+				dropped_pickup.equipment = Stats.gloves
+				dropped_pickup.position = entity.position
+				entity.add_sibling(dropped_pickup)
+			
+			Stats.apply(equipment)
 			entity.add_child(node)

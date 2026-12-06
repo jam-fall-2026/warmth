@@ -17,7 +17,6 @@ var coats: Array[Equipment]
 
 var _score: int
 
-
 func apply(equipment: Equipment) -> void:
 	max_hp += equipment.hp_bonus
 	accel *= equipment.accel_mult
@@ -26,6 +25,12 @@ func apply(equipment: Equipment) -> void:
 		Equipment.Type.SHOE: boots = equipment
 		Equipment.Type.GLOVE: gloves = equipment
 		Equipment.Type.COAT: coats.append(equipment)
+
+func unapply(equipment: Equipment) -> void:
+	if !equipment:
+		return
+	max_hp -= equipment.hp_bonus
+	accel /= equipment.accel_mult
 
 func _set_hp(hp_value : int) -> void:
 	hp = hp_value
