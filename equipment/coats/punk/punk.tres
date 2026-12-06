@@ -1,5 +1,6 @@
 [gd_resource type="Resource" script_class="Equipment" format=3 uid="uid://c4w1eth574l22"]
 
+[ext_resource type="PackedScene" uid="uid://dm7c77st5vua5" path="res://equipment/coats/punk/punk.tscn" id="1_182rg"]
 [ext_resource type="Script" uid="uid://cuohepi54k8cg" path="res://equipment/equipment.gd" id="1_gkd0c"]
 
 [resource]
@@ -8,4 +9,5 @@ name = "Punk Jacket"
 type = 1
 rarity = 2
 description = "Punk Jacket - +1 HP, damage nearby enemies"
+scene = ExtResource("1_182rg")
 metadata/_custom_type_script = "uid://cuohepi54k8cg"

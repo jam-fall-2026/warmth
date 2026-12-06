@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://sc6b6rt404gw" path="res://ui.tscn" id="1_pbtuc"]
 [ext_resource type="PackedScene" uid="uid://crdqi73uiu4aw" path="res://player/player.tscn" id="2_27ga2"]
 [ext_resource type="Shader" uid="uid://c5c0m8b1tnjtv" path="res://wobble.gdshader" id="4_h0wof"]
+[ext_resource type="PackedScene" uid="uid://cmkdqcdxcpyap" path="res://enemies/ranged_fella.tscn" id="5_fu4bq"]
 [ext_resource type="PackedScene" uid="uid://bx67t0qdrebpe" path="res://pickup/pickup.tscn" id="5_sbb53"]
 [ext_resource type="PackedScene" uid="uid://owfrvggd02vq" path="res://snow_particles.tscn" id="6_35c7g"]
 [ext_resource type="Resource" uid="uid://d4ih87m7pxwtv" path="res://equipment/coats/heated_coat/heated_coat.tres" id="9_35c7g"]
@@ -28,6 +29,12 @@ axis_stretch_vertical = 2
 [sub_resource type="Curve" id="Curve_g8a64"]
 _limits = [0.0, 10.0, 0.0, 1.0]
 _data = [Vector2(0, 10), 0.0, 0.0, 0, 0, Vector2(1, 0.1), 0.0, 0.0, 0, 0]
+point_count = 2
+metadata/_snap_enabled = true
+
+[sub_resource type="Curve" id="Curve_35c7g"]
+_limits = [0.0, 30.0, 0.0, 1.0]
+_data = [Vector2(0, 30), 0.0, 0.0, 0, 0, Vector2(1, 3), 0.0, 0.0, 0, 0]
 point_count = 2
 metadata/_snap_enabled = true
 
@@ -78,8 +85,15 @@ position = Vector2(162, -308)
 [node name="EnemySpawner" parent="." unique_id=1154677247 node_paths=PackedStringArray("player") instance=ExtResource("11_g8a64")]
 player = NodePath("../Player")
 snooligan_timer_curve = SubResource("Curve_g8a64")
+bluest_elf_timer_curve = SubResource("Curve_35c7g")
 icy_long_legs_timer_curve = SubResource("Curve_uvldv")
 
 [node name="Pickup" parent="." unique_id=16526876 instance=ExtResource("5_sbb53")]
 position = Vector2(587, -115)
 equipment = ExtResource("9_35c7g")
+
+[node name="RangedFella" parent="." unique_id=165997347 instance=ExtResource("5_fu4bq")]
+position = Vector2(3064, -838)
+
+[node name="RangedFella2" parent="." unique_id=2006253183 instance=ExtResource("5_fu4bq")]
+position = Vector2(-3151, 572)

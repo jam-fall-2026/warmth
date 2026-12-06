@@ -1,5 +1,6 @@
 [gd_resource type="Resource" script_class="Equipment" format=3 uid="uid://bmum575m5l7ef"]
 
+[ext_resource type="PackedScene" uid="uid://copxhiul8qmll" path="res://equipment/coats/grace/grace.tscn" id="1_kixoi"]
 [ext_resource type="Script" uid="uid://cuohepi54k8cg" path="res://equipment/equipment.gd" id="1_ug3dp"]
 
 [resource]
@@ -8,5 +9,6 @@ name = "Grace's Sweater"
 type = 1
 rarity = 3
 description = "Grace's Sweater - +1 HP, 2× Power"
+scene = ExtResource("1_kixoi")
 power_mult = 2.0
 metadata/_custom_type_script = "uid://cuohepi54k8cg"

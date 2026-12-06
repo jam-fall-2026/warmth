@@ -5,7 +5,14 @@
 [ext_resource type="PackedScene" uid="uid://cgc4kueuiptt2" path="res://enemies/components/melee_attack_component.tscn" id="3_dodmw"]
 [ext_resource type="PackedScene" uid="uid://cdkclf5t8tcyc" path="res://enemies/components/health_component.tscn" id="4_la3o7"]
 [ext_resource type="PackedScene" uid="uid://r13cv2b4evx5" path="res://enemies/components/drop_component.tscn" id="5_bix2w"]
+[ext_resource type="Script" uid="uid://cuohepi54k8cg" path="res://equipment/equipment.gd" id="6_q8m0q"]
+[ext_resource type="Resource" uid="uid://d4ih87m7pxwtv" path="res://equipment/coats/heated_coat/heated_coat.tres" id="7_las83"]
+[ext_resource type="Resource" uid="uid://cm1t7hsrdtiay" path="res://equipment/coats/june/june.tres" id="7_q8m0q"]
+[ext_resource type="Resource" uid="uid://bmum575m5l7ef" path="res://equipment/coats/grace/grace.tres" id="8_las83"]
 [ext_resource type="PackedScene" uid="uid://cq50u1la654w1" path="res://enemy_thermometer.tscn" id="8_vlajt"]
+[ext_resource type="Resource" uid="uid://bdu5lx86h67pi" path="res://equipment/coats/spark_jacket/spark_jacket.tres" id="9_vlajt"]
+[ext_resource type="Resource" uid="uid://canoquhy1b4o0" path="res://equipment/coats/puff/puff.tres" id="10_d1b5t"]
+[ext_resource type="Resource" uid="uid://c4w1eth574l22" path="res://equipment/coats/punk/punk.tres" id="11_g535h"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_yr4l5"]
 radius = 79.0
@@ -23,7 +30,7 @@ shape = SubResource("CircleShape2D_yr4l5")
 
 [node name="WalkComponent" parent="." unique_id=1773259643 node_paths=PackedStringArray("entity", "sprite") instance=ExtResource("2_qwsxr")]
 entity = NodePath("..")
-speed = 350.0
+speed = 500.0
 sprite = NodePath("../Sprite2D")
 
 [node name="MeleeAttackComponent" parent="." unique_id=1896419177 node_paths=PackedStringArray("entity") instance=ExtResource("3_dodmw")]
@@ -33,10 +40,13 @@ entity = NodePath("..")
 entity = NodePath("..")
 movement_component = NodePath("../WalkComponent")
 attack_component = NodePath("../MeleeAttackComponent")
-max_hp = 10
+max_hp = 30
 
 [node name="DropComponent" parent="." unique_id=154322017 node_paths=PackedStringArray("entity") instance=ExtResource("5_bix2w")]
 entity = NodePath("..")
+uncommon_chance = 1.0
+rare_chance = 1.0
+drop_pool = Array[ExtResource("6_q8m0q")]([ExtResource("7_q8m0q"), ExtResource("8_las83"), ExtResource("9_vlajt"), ExtResource("10_d1b5t"), ExtResource("11_g535h"), ExtResource("7_las83")])
 
 [node name="EnemyThermometer" parent="." unique_id=750961289 node_paths=PackedStringArray("health_component") instance=ExtResource("8_vlajt")]
 position = Vector2(-1, -394)

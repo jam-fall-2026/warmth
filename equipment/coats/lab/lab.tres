@@ -1,6 +1,7 @@
 [gd_resource type="Resource" script_class="Equipment" format=3 uid="uid://b8xnpkixjuoso"]
 
 [ext_resource type="Script" uid="uid://cuohepi54k8cg" path="res://equipment/equipment.gd" id="1_88j7u"]
+[ext_resource type="PackedScene" uid="uid://c2mwjd5bdc3fy" path="res://equipment/coats/lab/lab.tscn" id="1_r47ks"]
 
 [resource]
 script = ExtResource("1_88j7u")
@@ -8,5 +9,6 @@ name = "Labcoat"
 type = 1
 rarity = 1
 description = "Labcoat - +1 HP, 1.1× power"
+scene = ExtResource("1_r47ks")
 power_mult = 1.1
 metadata/_custom_type_script = "uid://cuohepi54k8cg"

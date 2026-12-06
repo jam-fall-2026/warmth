@@ -4,8 +4,8 @@ extends Node
 
 @export_range(0, 1) var drop_chance: float = 1
 @export_range(0, 2, 0.01, "or_greater") var common_chance: float = 1
-@export_range(0, 2, 0.01, "or_greater") var uncommon_chance: float = 1
-@export_range(0, 2, 0.01, "or_greater") var rare_chance: float = 1
+@export_range(0, 2, 0.01, "or_greater") var uncommon_chance: float = 0.5
+@export_range(0, 2, 0.01, "or_greater") var rare_chance: float = 0.25
 @export var drop_pool: Array[Equipment]
 
 
@@ -16,9 +16,9 @@ func trigger() -> void:
 		for equipment in drop_pool:
 			var weight: float
 			match equipment.rarity:
-				Equipment.Rarity.COMMON: weight = 1 * common_chance
-				Equipment.Rarity.UNCOMMON: weight = 0.5 * uncommon_chance
-				Equipment.Rarity.RARE: weight = 0.25 * rare_chance
+				Equipment.Rarity.COMMON: weight = common_chance
+				Equipment.Rarity.UNCOMMON: weight = uncommon_chance
+				Equipment.Rarity.RARE: weight = rare_chance
 			weights.append(weight)
 		
 		var rng := RandomNumberGenerator.new()

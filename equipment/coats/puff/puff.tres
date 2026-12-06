@@ -1,5 +1,6 @@
 [gd_resource type="Resource" script_class="Equipment" format=3 uid="uid://canoquhy1b4o0"]
 
+[ext_resource type="PackedScene" uid="uid://cflt06se7542q" path="res://equipment/coats/puff/puff.tscn" id="1_mppj4"]
 [ext_resource type="Script" uid="uid://cuohepi54k8cg" path="res://equipment/equipment.gd" id="1_vpur7"]
 
 [resource]
@@ -8,5 +9,6 @@ name = "Puffer Coat"
 type = 1
 rarity = 2
 description = "Puffer Coat - +8 HP"
+scene = ExtResource("1_mppj4")
 hp_bonus = 8
 metadata/_custom_type_script = "uid://cuohepi54k8cg"

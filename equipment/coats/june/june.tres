@@ -1,5 +1,6 @@
 [gd_resource type="Resource" script_class="Equipment" format=3 uid="uid://cm1t7hsrdtiay"]
 
+[ext_resource type="PackedScene" uid="uid://cd2euar2r2bb0" path="res://equipment/coats/june/june.tscn" id="1_hihmq"]
 [ext_resource type="Script" uid="uid://cuohepi54k8cg" path="res://equipment/equipment.gd" id="1_qd1sv"]
 
 [resource]
@@ -8,5 +9,6 @@ name = "June's Jacket"
 type = 1
 rarity = 3
 description = "June's Jacket - +10 HP"
+scene = ExtResource("1_hihmq")
 hp_bonus = 10
 metadata/_custom_type_script = "uid://cuohepi54k8cg"

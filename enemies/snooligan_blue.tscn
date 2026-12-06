@@ -8,8 +8,11 @@
 [ext_resource type="PackedScene" uid="uid://cdkclf5t8tcyc" path="res://enemies/components/health_component.tscn" id="6_x1a0s"]
 [ext_resource type="PackedScene" uid="uid://r13cv2b4evx5" path="res://enemies/components/drop_component.tscn" id="7_narrd"]
 [ext_resource type="Script" uid="uid://cuohepi54k8cg" path="res://equipment/equipment.gd" id="8_uojoa"]
-[ext_resource type="Resource" uid="uid://btfiga1wuu7km" path="res://equipment/shoes/running_shoes/running_shoes.tres" id="9_roxjo"]
+[ext_resource type="Resource" uid="uid://be8c8av87hs4y" path="res://equipment/coats/rain/rain.tres" id="9_1iuc8"]
+[ext_resource type="Resource" uid="uid://b8xnpkixjuoso" path="res://equipment/coats/lab/lab.tres" id="10_5ig7h"]
 [ext_resource type="PackedScene" uid="uid://cq50u1la654w1" path="res://enemy_thermometer.tscn" id="10_67y0b"]
+[ext_resource type="Resource" uid="uid://bdu5lx86h67pi" path="res://equipment/coats/spark_jacket/spark_jacket.tres" id="11_x1a0s"]
+[ext_resource type="Resource" uid="uid://dwa4uqmja44l" path="res://equipment/coats/xmas/xmas.tres" id="12_narrd"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_cog0x"]
 radius = 60.0
@@ -44,9 +47,11 @@ max_hp = 10
 
 [node name="DropComponent" parent="." unique_id=154322017 node_paths=PackedStringArray("entity") instance=ExtResource("7_narrd")]
 entity = NodePath("..")
-drop_pool = Dictionary[ExtResource("8_uojoa"), float]({
-ExtResource("9_roxjo"): 1.0
-})
+drop_chance = 0.33
+common_chance = 0.5
+uncommon_chance = 1.0
+rare_chance = 0.05
+drop_pool = Array[ExtResource("8_uojoa")]([ExtResource("9_1iuc8"), ExtResource("10_5ig7h"), ExtResource("11_x1a0s"), ExtResource("12_narrd")])
 
 [node name="EnemyThermometer" parent="." unique_id=750961289 node_paths=PackedStringArray("health_component") instance=ExtResource("10_67y0b")]
 position = Vector2(0, -216)

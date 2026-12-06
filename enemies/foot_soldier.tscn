@@ -5,7 +5,13 @@
 [ext_resource type="PackedScene" uid="uid://cgc4kueuiptt2" path="res://enemies/components/melee_attack_component.tscn" id="3_avumi"]
 [ext_resource type="PackedScene" uid="uid://cdkclf5t8tcyc" path="res://enemies/components/health_component.tscn" id="4_ibqfv"]
 [ext_resource type="PackedScene" uid="uid://r13cv2b4evx5" path="res://enemies/components/drop_component.tscn" id="5_o12co"]
+[ext_resource type="Script" uid="uid://cuohepi54k8cg" path="res://equipment/equipment.gd" id="6_hhujh"]
+[ext_resource type="Resource" uid="uid://btfiga1wuu7km" path="res://equipment/shoes/running_shoes/running_shoes.tres" id="7_g6s2r"]
+[ext_resource type="Resource" uid="uid://bdu5lx86h67pi" path="res://equipment/coats/spark_jacket/spark_jacket.tres" id="8_71x22"]
 [ext_resource type="PackedScene" uid="uid://cq50u1la654w1" path="res://enemy_thermometer.tscn" id="8_g6s2r"]
+[ext_resource type="Resource" uid="uid://be8c8av87hs4y" path="res://equipment/coats/rain/rain.tres" id="9_5o1d1"]
+[ext_resource type="Resource" uid="uid://c4w1eth574l22" path="res://equipment/coats/punk/punk.tres" id="10_ekbwr"]
+[ext_resource type="Resource" uid="uid://b8xnpkixjuoso" path="res://equipment/coats/lab/lab.tres" id="11_5gwvk"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_g6s2r"]
 radius = 100.0
@@ -40,6 +46,10 @@ max_hp = 50
 
 [node name="DropComponent" parent="." unique_id=154322017 node_paths=PackedStringArray("entity") instance=ExtResource("5_o12co")]
 entity = NodePath("..")
+drop_chance = 0.33
+uncommon_chance = 0.05
+rare_chance = 0.0
+drop_pool = Array[ExtResource("6_hhujh")]([ExtResource("7_g6s2r"), ExtResource("8_71x22"), ExtResource("9_5o1d1"), ExtResource("10_ekbwr"), ExtResource("11_5gwvk")])
 
 [node name="EnemyThermometer" parent="." unique_id=750961289 node_paths=PackedStringArray("health_component") instance=ExtResource("8_g6s2r")]
 position = Vector2(-1, -601)
