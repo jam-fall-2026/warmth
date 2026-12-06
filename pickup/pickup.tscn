@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://bjfn7khuv2pc1" path="res://pickup/pickup.gd" id="1_iqk3k"]
 [ext_resource type="Texture2D" uid="uid://bfite187i0lds" path="res://pickup/aura.png" id="2_amdaw"]
 [ext_resource type="Texture2D" uid="uid://b2lywhw20licl" path="res://pickup/shoe.png" id="2_weqpt"]
+[ext_resource type="PackedScene" uid="uid://blrigungv8cl8" path="res://pickup/popup.tscn" id="4_17ljw"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_4xgjc"]
 radius = 120.203995
@@ -72,7 +73,7 @@ _data = {
 
 [node name="Pickup" type="Area2D" unique_id=16526876]
 collision_layer = 256
-collision_mask = 0
+collision_mask = 512
 script = ExtResource("1_iqk3k")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1469132235]
@@ -89,3 +90,9 @@ offset = Vector2(0, -64)
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1729708247]
 libraries/ = SubResource("AnimationLibrary_0tmqx")
 autoplay = &"float"
+
+[node name="Popup" parent="." unique_id=849800418 instance=ExtResource("4_17ljw")]
+scale = Vector2(1e-05, 1e-05)
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]
+[connection signal="area_exited" from="." to="." method="_on_area_exited"]

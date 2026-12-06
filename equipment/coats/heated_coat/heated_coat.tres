@@ -2,12 +2,12 @@
 
 [ext_resource type="Script" uid="uid://cuohepi54k8cg" path="res://equipment/equipment.gd" id="1_3hhjh"]
 [ext_resource type="PackedScene" uid="uid://bhi1cxdjbdx8m" path="res://equipment/coats/heated_coat/heated_coat.tscn" id="1_l4fvs"]
-[ext_resource type="Texture2D" uid="uid://c1ou5kniiij8x" path="res://equipment/coats/heated_coat/base_coat.png" id="3_gjqnp"]
 
 [resource]
 script = ExtResource("1_3hhjh")
 name = "Basecoat"
 type = 1
-sprite = ExtResource("3_gjqnp")
+rarity = 3
+description = "Heated Coat - Creates a ring of heat every 1.5 seconds"
 scene = ExtResource("1_l4fvs")
 metadata/_custom_type_script = "uid://cuohepi54k8cg"

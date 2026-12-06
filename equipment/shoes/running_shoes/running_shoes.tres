@@ -7,6 +7,8 @@
 script = ExtResource("1_fw536")
 name = "Running Shoes"
 type = 2
+rarity = 3
+description = "Running Shoes - 2x Acceleration"
 scene = ExtResource("1_ignhk")
 accel_mult = 2.0
 metadata/_custom_type_script = "uid://cuohepi54k8cg"
