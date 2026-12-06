@@ -78,10 +78,11 @@ projectile = ExtResource("5_5ig7h")
 projectile_speed = 500.0
 cooldown = 0.33
 
-[node name="HealthComponent" parent="." unique_id=1939018981 node_paths=PackedStringArray("entity", "movement_component", "attack_component") instance=ExtResource("6_x1a0s")]
+[node name="HealthComponent" parent="." unique_id=1939018981 node_paths=PackedStringArray("entity", "movement_component", "attack_component", "animation_component") instance=ExtResource("6_x1a0s")]
 entity = NodePath("..")
 movement_component = NodePath("../RangedWalkComponent")
 attack_component = NodePath("../ShootingComponent")
+animation_component = NodePath("../AnimationPlayer")
 max_hp = 10
 
 [node name="DropComponent" parent="." unique_id=154322017 node_paths=PackedStringArray("entity") instance=ExtResource("7_narrd")]

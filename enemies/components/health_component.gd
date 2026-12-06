@@ -5,6 +5,7 @@ signal hp_changed(value: int)
 @export var entity: CharacterBody2D
 @export var movement_component: Node
 @export var attack_component: Node
+@export var animation_component: AnimationPlayer
 @export var max_hp: int
 
 @onready var hp: int = max_hp : set = _set_hp
@@ -23,6 +24,9 @@ func die() -> void:
 	if attack_component:
 		attack_component.disabled = true
 	entity.get_node("CollisionShape2D").disabled = true
+	if animation_component:
+		animation_component.active = false
+	
 	var tween: Tween = get_tree().create_tween()
 	tween.tween_property(entity, "modulate:a", 0, 1)
 	Stats.add_score(10 * max_hp)

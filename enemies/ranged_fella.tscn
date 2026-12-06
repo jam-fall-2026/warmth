@@ -77,10 +77,11 @@ entity = NodePath("..")
 projectile = ExtResource("4_yl2k6")
 projectile_speed = 500.0
 
-[node name="HealthComponent" parent="." unique_id=1939018981 node_paths=PackedStringArray("entity", "movement_component", "attack_component") instance=ExtResource("5_d5iu2")]
+[node name="HealthComponent" parent="." unique_id=1939018981 node_paths=PackedStringArray("entity", "movement_component", "attack_component", "animation_component") instance=ExtResource("5_d5iu2")]
 entity = NodePath("..")
 movement_component = NodePath("../RangedWalkComponent")
 attack_component = NodePath("../ShootingComponent")
+animation_component = NodePath("../AnimationPlayer")
 max_hp = 10
 
 [node name="DropComponent" parent="." unique_id=154322017 node_paths=PackedStringArray("entity") instance=ExtResource("6_mdef7")]
