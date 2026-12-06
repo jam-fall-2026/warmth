@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b48korhpkuxjt"]
 
-[ext_resource type="Texture2D" uid="uid://c6ndnwoi4ho1s" path="res://icon.svg" id="1_1rabv"]
+[ext_resource type="Texture2D" uid="uid://ckdsk5p6lkfbr" path="res://enemies/icy_long_legs.png" id="1_g6s2r"]
 [ext_resource type="PackedScene" uid="uid://df1t8vg0lqvd6" path="res://enemies/components/walk_component.tscn" id="2_neci8"]
 [ext_resource type="PackedScene" uid="uid://cgc4kueuiptt2" path="res://enemies/components/melee_attack_component.tscn" id="3_avumi"]
 [ext_resource type="PackedScene" uid="uid://cdkclf5t8tcyc" path="res://enemies/components/health_component.tscn" id="4_ibqfv"]
@@ -9,19 +9,20 @@
 [ext_resource type="Resource" uid="uid://d4ih87m7pxwtv" path="res://equipment/coats/heated_coat/heated_coat.tres" id="7_g6s2r"]
 [ext_resource type="PackedScene" uid="uid://cq50u1la654w1" path="res://enemy_thermometer.tscn" id="8_g6s2r"]
 
-[sub_resource type="CircleShape2D" id="CircleShape2D_4xgjc"]
-radius = 60.0
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_g6s2r"]
+radius = 100.0
+height = 500.0
 
 [node name="FootSoldier" type="CharacterBody2D" unique_id=1698442801]
 collision_layer = 4
 collision_mask = 4
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1070653043]
-modulate = Color(0.8829012, 0.4337483, 0.1697666, 1)
-texture = ExtResource("1_1rabv")
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("1_g6s2r")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1733689844]
-shape = SubResource("CircleShape2D_4xgjc")
+shape = SubResource("CapsuleShape2D_g6s2r")
 
 [node name="WalkComponent" parent="." unique_id=1773259643 node_paths=PackedStringArray("entity") instance=ExtResource("2_neci8")]
 entity = NodePath("..")
@@ -43,5 +44,5 @@ ExtResource("7_g6s2r"): 1.0
 })
 
 [node name="EnemyThermometer" parent="." unique_id=750961289 node_paths=PackedStringArray("health_component") instance=ExtResource("8_g6s2r")]
-position = Vector2(-1, -123)
+position = Vector2(-1, -316)
 health_component = NodePath("../HealthComponent")

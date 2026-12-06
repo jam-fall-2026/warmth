@@ -33,6 +33,11 @@ _data = [Vector2(0, 10), 0.0, 0.0, 0, 0, Vector2(1, 0.1), 0.0, 0.0, 0, 0]
 point_count = 2
 metadata/_snap_enabled = true
 
+[sub_resource type="Curve" id="Curve_uvldv"]
+_limits = [0.0, 20.0, 0.0, 1.0]
+_data = [Vector2(0, 20), 0.0, 0.0, 0, 0, Vector2(1, 0.21917915), 0.0, 0.0, 0, 0]
+point_count = 2
+
 [node name="Arena" type="Node2D" unique_id=1701602186]
 y_sort_enabled = true
 
@@ -95,3 +100,4 @@ position = Vector2(600, 1000)
 [node name="EnemySpawner" parent="." unique_id=1154677247 node_paths=PackedStringArray("player") instance=ExtResource("11_g8a64")]
 player = NodePath("../Player")
 snooligan_timer_curve = SubResource("Curve_g8a64")
+icy_long_legs_timer_curve = SubResource("Curve_uvldv")

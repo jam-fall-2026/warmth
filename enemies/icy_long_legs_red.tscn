@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://bxu53yp3fx5d8"]
+
+[ext_resource type="Texture2D" uid="uid://q636q8ltp3h8" path="res://enemies/icy_long_legs_red.png" id="1_jayom"]
+[ext_resource type="PackedScene" uid="uid://df1t8vg0lqvd6" path="res://enemies/components/walk_component.tscn" id="2_adf06"]
+[ext_resource type="PackedScene" uid="uid://cgc4kueuiptt2" path="res://enemies/components/melee_attack_component.tscn" id="3_u5hly"]
+[ext_resource type="PackedScene" uid="uid://cdkclf5t8tcyc" path="res://enemies/components/health_component.tscn" id="4_vk2t8"]
+[ext_resource type="PackedScene" uid="uid://r13cv2b4evx5" path="res://enemies/components/drop_component.tscn" id="5_ypxpj"]
+[ext_resource type="Script" uid="uid://cuohepi54k8cg" path="res://equipment/equipment.gd" id="6_540a1"]
+[ext_resource type="Resource" uid="uid://d4ih87m7pxwtv" path="res://equipment/coats/heated_coat/heated_coat.tres" id="7_647be"]
+[ext_resource type="PackedScene" uid="uid://cq50u1la654w1" path="res://enemy_thermometer.tscn" id="8_xkogl"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_g6s2r"]
+radius = 100.0
+height = 500.0
+
+[node name="FootSoldier" type="CharacterBody2D" unique_id=1698442801]
+collision_layer = 4
+collision_mask = 4
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1070653043]
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("1_jayom")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1733689844]
+shape = SubResource("CapsuleShape2D_g6s2r")
+
+[node name="WalkComponent" parent="." unique_id=1773259643 node_paths=PackedStringArray("entity") instance=ExtResource("2_adf06")]
+entity = NodePath("..")
+speed = 250.0
+
+[node name="MeleeAttackComponent" parent="." unique_id=1896419177 node_paths=PackedStringArray("entity") instance=ExtResource("3_u5hly")]
+entity = NodePath("..")
+
+[node name="HealthComponent" parent="." unique_id=1939018981 node_paths=PackedStringArray("entity", "movement_component", "attack_component") instance=ExtResource("4_vk2t8")]
+entity = NodePath("..")
+movement_component = NodePath("../WalkComponent")
+attack_component = NodePath("../MeleeAttackComponent")
+max_hp = 100
+
+[node name="DropComponent" parent="." unique_id=154322017 node_paths=PackedStringArray("entity") instance=ExtResource("5_ypxpj")]
+entity = NodePath("..")
+drop_pool = Dictionary[ExtResource("6_540a1"), float]({
+ExtResource("7_647be"): 1.0
+})
+
+[node name="EnemyThermometer" parent="." unique_id=750961289 node_paths=PackedStringArray("health_component") instance=ExtResource("8_xkogl")]
+position = Vector2(-1, -316)
+health_component = NodePath("../HealthComponent")
