@@ -8,6 +8,6 @@ script = ExtResource("1_3hhjh")
 name = "Basecoat"
 type = 1
 rarity = 3
-description = "Heated Coat - Creates a ring of heat every 1.5 seconds"
+description = "Heated Coat - +1 HP, creates a ring of heat every 1.5 seconds"
 scene = ExtResource("1_l4fvs")
 metadata/_custom_type_script = "uid://cuohepi54k8cg"

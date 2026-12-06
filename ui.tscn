@@ -45,6 +45,7 @@ theme_override_constants/separation = 32
 [node name="HpBar" type="TextureProgressBar" parent="MarginContainer/HBoxContainer" unique_id=1875069401]
 custom_minimum_size = Vector2(177, 0)
 layout_mode = 2
+size_flags_vertical = 8
 step = 0.0
 value = 50.0
 fill_mode = 3

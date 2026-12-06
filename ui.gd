@@ -10,8 +10,13 @@ func _ready() -> void:
 	hp_bar.value = Stats.hp
 	
 	Stats.hp_changed.connect(hp_bar.set_value)
-	Stats.max_hp_changed.connect(hp_bar.set_max)
+	Stats.max_hp_changed.connect(_on_max_hp_changed)
 	Stats.score_added.connect(on_score_added)
+
+
+func _on_max_hp_changed(value: int) -> void:
+	hp_bar.max_value = value
+	hp_bar.custom_minimum_size.y = min(value * 32, hp_bar.get_parent().size.y)
 
 
 func on_score_added(amount: int, total: int) -> void:
