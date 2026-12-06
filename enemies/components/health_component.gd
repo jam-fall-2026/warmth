@@ -24,6 +24,7 @@ func die() -> void:
 		attack_component.disabled = true
 	var tween: Tween = get_tree().create_tween()
 	tween.tween_property(entity, "modulate:a", 0, 1)
+	Stats.add_score(10 * max_hp)
 	await tween.finished
 	$"../DropComponent".trigger()
 	entity.queue_free()
