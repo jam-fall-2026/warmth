@@ -10,6 +10,7 @@ const BASE_ACCEL = 22
 var hp = BASE_MAX_HP : set = _set_hp
 var max_hp = BASE_MAX_HP : set = _set_max_hp
 var accel = BASE_ACCEL
+var power: float = 1
 
 var boots: Equipment
 var gloves: Equipment

@@ -8,7 +8,7 @@ func _physics_process(_delta: float) -> void:
 	if !is_on_cooldown:
 		for body in area_2d.get_overlapping_bodies():
 			if !body.is_in_group("player"):
-				body.get_node("HealthComponent").hp -= 1
+				body.get_node("HealthComponent").hp -= Stats.power
 			is_on_cooldown = true
 		if is_on_cooldown:
 			$Timer.start()
