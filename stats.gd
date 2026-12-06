@@ -20,7 +20,9 @@ var _score: int
 
 func apply(equipment: Equipment) -> void:
 	max_hp += equipment.hp_bonus
+	hp += equipment.hp_bonus
 	accel *= equipment.accel_mult
+	power *= equipment.power_mult
 	
 	match equipment.type:
 		Equipment.Type.SHOE: boots = equipment
