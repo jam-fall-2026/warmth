@@ -3,9 +3,9 @@ extends Node
 @export var entity: Node2D
 
 @export_range(0, 1) var drop_chance: float = 1
-@export_range(0, 1) var common_chance: float = 1
-@export_range(0, 1) var uncommon_chance: float = 1
-@export_range(0, 1) var rare_chance: float = 1
+@export_range(0, 2, 0.01, "or_greater") var common_chance: float = 1
+@export_range(0, 2, 0.01, "or_greater") var uncommon_chance: float = 1
+@export_range(0, 2, 0.01, "or_greater") var rare_chance: float = 1
 @export var drop_pool: Array[Equipment]
 
 
