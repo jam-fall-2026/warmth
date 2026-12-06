@@ -29,9 +29,9 @@ anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
 offset_left = -1514.0
-offset_top = -356.5
+offset_top = -535.5
 offset_right = 1514.0
-offset_bottom = 356.5
+offset_bottom = 535.5
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_colors/font_color = Color(0, 0, 0, 1)
@@ -40,7 +40,9 @@ theme_override_font_sizes/font_size = 128
 text = "‘Twas the night before Christmas, cold all through the land
 When Ruby was woken, head deep in the sand
 An ice age had swept by the world in a shock
-Questions emerged, answers did not..."
+Questions emerged, answers did not...
+To outpace your foes you must be so fast
+Remember that you can press space to dash."
 horizontal_alignment = 1
 max_lines_visible = 0
 
