@@ -10,7 +10,7 @@ extends Node
 
 
 func trigger() -> void:
-	if randf() <= drop_chance:
+	if not drop_pool.is_empty() and randf() <= drop_chance:
 		var weights: Array[float]
 		
 		for equipment in drop_pool:
