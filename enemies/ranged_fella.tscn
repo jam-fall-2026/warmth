@@ -14,6 +14,7 @@
 [ext_resource type="Resource" uid="uid://bdu5lx86h67pi" path="res://equipment/coats/spark_jacket/spark_jacket.tres" id="11_w2huo"]
 [ext_resource type="Resource" uid="uid://dwa4uqmja44l" path="res://equipment/coats/xmas/xmas.tres" id="12_h1osy"]
 [ext_resource type="Resource" uid="uid://b85bb5coc7ymc" path="res://equipment/coats/trenchcoat/trenchcoat.tres" id="13_h1osy"]
+[ext_resource type="PackedScene" uid="uid://b0godccs1fmpt" path="res://enemies/components/hurt_particles.tscn" id="15_7hpfe"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_cog0x"]
 radius = 60.0
@@ -59,6 +60,8 @@ _data = {
 collision_layer = 4
 collision_mask = 4
 
+[node name="HurtParticles" parent="." unique_id=2101142722 instance=ExtResource("15_7hpfe")]
+
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=2099429679]
 rotation = -0.08726646
 texture = ExtResource("1_xf5nq")
@@ -93,6 +96,8 @@ drop_pool = Array[ExtResource("7_xf5nq")]([ExtResource("9_3v5yk"), ExtResource("
 [node name="EnemyThermometer" parent="." unique_id=750961289 node_paths=PackedStringArray("health_component") instance=ExtResource("9_aycbl")]
 position = Vector2(0, -216)
 health_component = NodePath("../HealthComponent")
+
+[connection signal="hp_changed" from="HealthComponent" to="HurtParticles" method="set_emitting" unbinds=1 binds= [true]]
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1846699169]
 libraries/ = SubResource("AnimationLibrary_8qmll")

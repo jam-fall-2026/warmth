@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://b0godccs1fmpt"]
+
+[ext_resource type="Texture2D" uid="uid://blm7ckomes46d" path="res://enemies/hurt.png" id="1_o4ahe"]
+
+[sub_resource type="Curve" id="Curve_bmeet"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(0.90000004, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 3
+metadata/_snap_enabled = true
+
+[sub_resource type="CurveTexture" id="CurveTexture_o4ahe"]
+curve = SubResource("Curve_bmeet")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_vlajt"]
+particle_flag_disable_z = true
+angle_min = 1.0728835e-05
+angle_max = 360.00003
+spread = 180.0
+initial_velocity_min = 400.0
+initial_velocity_max = 800.0
+gravity = Vector3(0, 0, 0)
+scale_min = 0.5
+alpha_curve = SubResource("CurveTexture_o4ahe")
+
+[node name="HurtParticles" type="GPUParticles2D" unique_id=2101142722]
+emitting = false
+amount = 2
+texture = ExtResource("1_o4ahe")
+lifetime = 0.25
+one_shot = true
+explosiveness = 0.75
+process_material = SubResource("ParticleProcessMaterial_vlajt")
