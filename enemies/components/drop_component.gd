@@ -7,9 +7,10 @@ extends Node
 
 
 func trigger() -> void:
-	var rng := RandomNumberGenerator.new()
-	rng.rand_weighted(drop_pool.values())
-	var pickup := preload("uid://bx67t0qdrebpe").instantiate()
-	pickup.equipment = drop_pool.keys().get(0)
-	pickup.position = entity.position
-	entity.add_sibling(pickup)
+	if randf() <= drop_chance:
+		var rng := RandomNumberGenerator.new()
+		rng.rand_weighted(drop_pool.values())
+		var pickup := preload("uid://bx67t0qdrebpe").instantiate()
+		pickup.equipment = drop_pool.keys().get(0)
+		pickup.position = entity.position
+		entity.add_sibling(pickup)
