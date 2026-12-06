@@ -12,10 +12,12 @@ radius = 700.0
 script = ExtResource("1_pq7au")
 
 [node name="RedRing" type="Sprite2D" parent="." unique_id=1753241336]
+visible = false
 scale = Vector2(2.3, 2.3)
 texture = ExtResource("2_qlh5f")
 
 [node name="RedCircle" type="Sprite2D" parent="." unique_id=1870633483]
+visible = false
 modulate = Color(1, 1, 1, 0.39215687)
 scale = Vector2(2.3, 2.3)
 texture = ExtResource("3_yt0k5")
