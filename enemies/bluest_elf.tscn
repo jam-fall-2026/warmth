@@ -39,7 +39,7 @@ sprite = NodePath("../Sprite2D")
 
 [node name="MeleeAttackComponent" parent="." unique_id=1896419177 node_paths=PackedStringArray("entity") instance=ExtResource("3_dodmw")]
 entity = NodePath("..")
-attack_speed = 0.5
+attack_speed = 0.25
 
 [node name="HealthComponent" parent="." unique_id=1939018981 node_paths=PackedStringArray("entity", "movement_component", "attack_component") instance=ExtResource("4_la3o7")]
 entity = NodePath("..")

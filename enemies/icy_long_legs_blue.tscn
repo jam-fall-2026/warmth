@@ -20,6 +20,60 @@
 radius = 100.0
 height = 500.0
 
+[sub_resource type="Animation" id="Animation_h1osy"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [-0.08726646]
+}
+
+[sub_resource type="Animation" id="Animation_7hpfe"]
+resource_name = "wobble"
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [-0.2617994, 0.17453292]
+}
+
+[sub_resource type="Animation" id="Animation_5gwvk"]
+resource_name = "wobble_full"
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [-0.17453292, 0.17453292]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ur84q"]
+_data = {
+&"RESET": SubResource("Animation_h1osy"),
+&"wobble": SubResource("Animation_7hpfe"),
+&"wobble_full": SubResource("Animation_5gwvk")
+}
+
 [node name="FootSoldier" type="CharacterBody2D" unique_id=1698442801]
 collision_layer = 4
 collision_mask = 4
@@ -28,6 +82,7 @@ collision_mask = 4
 scale = Vector2(0.99999994, 0.99999994)
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1070653043]
+rotation = -0.08726646
 scale = Vector2(0.8, 0.8)
 texture = ExtResource("1_3d5mx")
 offset = Vector2(0, -300)
@@ -61,5 +116,10 @@ drop_pool = Array[ExtResource("6_gsygg")]([ExtResource("7_gsygg"), ExtResource("
 [node name="EnemyThermometer" parent="." unique_id=750961289 node_paths=PackedStringArray("health_component") instance=ExtResource("8_ur84q")]
 position = Vector2(-1, -316)
 health_component = NodePath("../HealthComponent")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1992549308]
+libraries/ = SubResource("AnimationLibrary_ur84q")
+autoplay = &"wobble_full"
+speed_scale = 2.0
 
 [connection signal="hp_changed" from="HealthComponent" to="HurtParticles" method="set_emitting" unbinds=1 binds= [true]]
