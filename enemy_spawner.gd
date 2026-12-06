@@ -34,7 +34,10 @@ func _on_bluest_elf_timer_timeout() -> void:
 
 
 func _on_snooligan_timer_timeout() -> void:
-	var node = preload("uid://cmkdqcdxcpyap").instantiate()
+	var variations: Dictionary[String, float] = {"uid://cmkdqcdxcpyap": .7, "uid://d2hwslefru5q6": .1, "uid://brifat1vm0vfx": .1, "uid://bh368hlp4ik7l": .1}
+	var rng = RandomNumberGenerator.new()
+	var loaded_uid: String = variations.keys()[rng.rand_weighted(variations.values())]
+	var node = load(loaded_uid).instantiate()
 	node.position = random_pos()
 	add_sibling(node)
 	

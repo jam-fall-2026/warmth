@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://brifat1vm0vfx"]
+
+[ext_resource type="Texture2D" uid="uid://gtuteduj24he" path="res://enemies/snooligan_red.png" id="1_l4mnm"]
+[ext_resource type="Script" uid="uid://bhb1qmlphyygl" path="res://enemies/ranged_fella_sprite.gd" id="2_hu3gg"]
+[ext_resource type="PackedScene" uid="uid://cb50tw5feb4dq" path="res://enemies/components/ranged_walk_component.tscn" id="3_0hr6f"]
+[ext_resource type="PackedScene" uid="uid://cdxoarqna742b" path="res://enemies/components/shooting_component.tscn" id="4_bvu3p"]
+[ext_resource type="PackedScene" uid="uid://ctrrro738n6xu" path="res://enemies/snowball.tscn" id="5_ytfh1"]
+[ext_resource type="PackedScene" uid="uid://cdkclf5t8tcyc" path="res://enemies/components/health_component.tscn" id="6_8d0as"]
+[ext_resource type="PackedScene" uid="uid://r13cv2b4evx5" path="res://enemies/components/drop_component.tscn" id="7_t6bah"]
+[ext_resource type="Script" uid="uid://cuohepi54k8cg" path="res://equipment/equipment.gd" id="8_a55qb"]
+[ext_resource type="Resource" uid="uid://btfiga1wuu7km" path="res://equipment/shoes/running_shoes/running_shoes.tres" id="9_wa8uk"]
+[ext_resource type="PackedScene" uid="uid://cq50u1la654w1" path="res://enemy_thermometer.tscn" id="10_tl7sl"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_cog0x"]
+radius = 60.0
+
+[node name="RangedFella" type="CharacterBody2D" unique_id=165997347]
+collision_layer = 4
+collision_mask = 4
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2099429679]
+texture = ExtResource("1_l4mnm")
+offset = Vector2(0, -50)
+script = ExtResource("2_hu3gg")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1541156956]
+shape = SubResource("CircleShape2D_cog0x")
+
+[node name="RangedWalkComponent" parent="." unique_id=1972433428 node_paths=PackedStringArray("entity") instance=ExtResource("3_0hr6f")]
+entity = NodePath("..")
+speed = 250.0
+
+[node name="ShootingComponent" parent="." unique_id=250990999 node_paths=PackedStringArray("entity") instance=ExtResource("4_bvu3p")]
+entity = NodePath("..")
+projectile = ExtResource("5_ytfh1")
+projectile_speed = 500.0
+
+[node name="HealthComponent" parent="." unique_id=1939018981 node_paths=PackedStringArray("entity", "movement_component", "attack_component") instance=ExtResource("6_8d0as")]
+entity = NodePath("..")
+movement_component = NodePath("../RangedWalkComponent")
+attack_component = NodePath("../ShootingComponent")
+max_hp = 30
+
+[node name="DropComponent" parent="." unique_id=154322017 node_paths=PackedStringArray("entity") instance=ExtResource("7_t6bah")]
+entity = NodePath("..")
+drop_pool = Dictionary[ExtResource("8_a55qb"), float]({
+ExtResource("9_wa8uk"): 1.0
+})
+
+[node name="EnemyThermometer" parent="." unique_id=750961289 node_paths=PackedStringArray("health_component") instance=ExtResource("10_tl7sl")]
+position = Vector2(0, -216)
+health_component = NodePath("../HealthComponent")
