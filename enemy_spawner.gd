@@ -1,0 +1,45 @@
+extends Node
+
+const SPAWN_RADIUS = 1800
+
+@export var player: Node2D
+
+@export var snooligan_timer_curve: Curve
+@export var bluest_elf_timer_curve: Curve
+@export var icy_long_legs_timer_curve: Curve
+
+@onready var game_timer: Timer = $GameTimer
+@onready var bluest_elf_timer: Timer = $BluestElfTimer
+@onready var snooligan_timer: Timer = $SnooliganTimer
+@onready var icy_long_legs_timer: Timer = $IcyLongLegsTimer
+
+
+func _ready() -> void:
+	start_timer(bluest_elf_timer, bluest_elf_timer_curve)
+	start_timer(snooligan_timer, snooligan_timer_curve)
+	start_timer(icy_long_legs_timer, icy_long_legs_timer_curve)
+
+
+func random_pos() -> Vector2:
+	return player.position + Vector2.from_angle(randf_range(0, TAU)) * SPAWN_RADIUS
+
+
+func start_timer(timer: Timer, curve: Curve) -> void:
+	if not curve: return
+	timer.start(curve.sample(game_timer.time_left / game_timer.wait_time))
+
+
+func _on_bluest_elf_timer_timeout() -> void:
+	start_timer(bluest_elf_timer, bluest_elf_timer_curve)
+
+
+func _on_snooligan_timer_timeout() -> void:
+	var node = preload("uid://cmkdqcdxcpyap").instantiate()
+	node.position = random_pos()
+	add_sibling(node)
+	
+	start_timer(snooligan_timer, snooligan_timer_curve)
+
+
+func _on_icy_long_legs_timer_timeout() -> void:
+	start_timer(icy_long_legs_timer, icy_long_legs_timer_curve)
