@@ -17,7 +17,7 @@ func _physics_process(_delta: float) -> void:
 	if not player: return
 	var distance: Vector2 = player.global_position - entity.global_position
 	if absf(distance.x) < 200 and absf(distance.y) < 200 and !is_on_cooldown:
-		player.damage(damage)
+		player.get_node(^"PlayerComponent").damage(damage)
 		is_on_cooldown = true
 		$Timer.start(cooldown)
 
