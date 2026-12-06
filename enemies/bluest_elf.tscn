@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://udkpadjidlhy"]
 
+[ext_resource type="PackedScene" uid="uid://b0godccs1fmpt" path="res://enemies/components/hurt_particles.tscn" id="1_las83"]
 [ext_resource type="Texture2D" uid="uid://ccksokf4ckt7h" path="res://enemies/the_grabber.png" id="1_yr4l5"]
 [ext_resource type="PackedScene" uid="uid://df1t8vg0lqvd6" path="res://enemies/components/walk_component.tscn" id="2_qwsxr"]
 [ext_resource type="PackedScene" uid="uid://cgc4kueuiptt2" path="res://enemies/components/melee_attack_component.tscn" id="3_dodmw"]
@@ -20,6 +21,9 @@ radius = 79.0
 [node name="BluestElf" type="CharacterBody2D" unique_id=1698442801]
 collision_layer = 4
 collision_mask = 4
+
+[node name="HurtParticles" parent="." unique_id=2101142722 instance=ExtResource("1_las83")]
+position = Vector2(0, -86)
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1070653043]
 texture = ExtResource("1_yr4l5")
@@ -52,3 +56,5 @@ drop_pool = Array[ExtResource("6_q8m0q")]([ExtResource("7_q8m0q"), ExtResource("
 [node name="EnemyThermometer" parent="." unique_id=750961289 node_paths=PackedStringArray("health_component") instance=ExtResource("8_vlajt")]
 position = Vector2(-1, -394)
 health_component = NodePath("../HealthComponent")
+
+[connection signal="hp_changed" from="HealthComponent" to="HurtParticles" method="set_emitting" unbinds=1 binds= [true]]
