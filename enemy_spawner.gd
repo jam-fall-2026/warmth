@@ -26,7 +26,7 @@ func random_pos() -> Vector2:
 
 func start_timer(timer: Timer, curve: Curve) -> void:
 	if not curve: return
-	timer.start(curve.sample(game_timer.time_left / game_timer.wait_time))
+	timer.start(curve.sample(1 - game_timer.time_left / game_timer.wait_time))
 
 
 func _on_bluest_elf_timer_timeout() -> void:

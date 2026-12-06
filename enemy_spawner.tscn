@@ -6,14 +6,18 @@
 script = ExtResource("1_ewhtn")
 
 [node name="GameTimer" type="Timer" parent="." unique_id=2051404064]
-wait_time = 5.0
+wait_time = 180.0
 one_shot = true
+autostart = true
 
 [node name="BluestElfTimer" type="Timer" parent="." unique_id=1688411828]
+one_shot = true
 
 [node name="SnooliganTimer" type="Timer" parent="." unique_id=1074397736]
+one_shot = true
 
 [node name="IcyLongLegsTimer" type="Timer" parent="." unique_id=1291818155]
+one_shot = true
 
 [connection signal="timeout" from="BluestElfTimer" to="." method="_on_bluest_elf_timer_timeout"]
 [connection signal="timeout" from="SnooliganTimer" to="." method="_on_snooligan_timer_timeout"]
