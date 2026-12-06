@@ -16,11 +16,11 @@ func _set_hp(hp_value : int) -> void:
 
 func die() -> void:
 	is_dead = true
-	$"../DropComponent".trigger()
 	movement_component.speed = 0
 	if attack_component:
 		attack_component.disabled = true
 	var tween: Tween = get_tree().create_tween()
 	tween.tween_property(entity, "modulate:a", 0, 1)
 	await tween.finished
+	$"../DropComponent".trigger()
 	entity.queue_free()
