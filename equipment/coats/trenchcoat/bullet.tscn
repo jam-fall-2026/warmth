@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://c2m4fuqnaodd3"]
+
+[ext_resource type="Texture2D" uid="uid://ddgjegwyj6rxl" path="res://equipment/coats/trenchcoat/bullet.png" id="1_7i81v"]
+[ext_resource type="Script" uid="uid://chp8pxjr7gwne" path="res://equipment/coats/trenchcoat/bullet.gd" id="1_alnbb"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_y2ry1"]
+radius = 20.0
+height = 90.0
+
+[node name="Bullet" type="CharacterBody2D" unique_id=795321666]
+collision_layer = 0
+collision_mask = 0
+script = ExtResource("1_alnbb")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1787517785]
+texture = ExtResource("1_7i81v")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=509355060]
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_y2ry1")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1351643253]
+collision_layer = 0
+collision_mask = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1267315192]
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_y2ry1")

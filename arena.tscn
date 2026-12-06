@@ -5,10 +5,10 @@
 [ext_resource type="PackedScene" uid="uid://crdqi73uiu4aw" path="res://player/player.tscn" id="2_27ga2"]
 [ext_resource type="PackedScene" uid="uid://b48korhpkuxjt" path="res://enemies/foot_soldier.tscn" id="3_27ga2"]
 [ext_resource type="Shader" uid="uid://c5c0m8b1tnjtv" path="res://wobble.gdshader" id="4_h0wof"]
-[ext_resource type="PackedScene" uid="uid://bhi1cxdjbdx8m" path="res://equipment/coats/heated_coat/heated_coat.tscn" id="5_35c7g"]
 [ext_resource type="PackedScene" uid="uid://cmkdqcdxcpyap" path="res://enemies/ranged_fella.tscn" id="5_fu4bq"]
 [ext_resource type="PackedScene" uid="uid://bx67t0qdrebpe" path="res://pickup/pickup.tscn" id="5_sbb53"]
 [ext_resource type="Resource" uid="uid://btfiga1wuu7km" path="res://equipment/shoes/running_shoes/running_shoes.tres" id="6_sbb53"]
+[ext_resource type="PackedScene" uid="uid://dyraeyipjh0hh" path="res://equipment/coats/trenchcoat/trenchcoat.tscn" id="6_uvldv"]
 [ext_resource type="Texture2D" uid="uid://b7gcjn3x3vn8t" path="res://cliff.png" id="10_n068f"]
 [ext_resource type="PackedScene" uid="uid://ba0b2lu48qswp" path="res://enemy_spawner.tscn" id="11_g8a64"]
 
@@ -74,7 +74,7 @@ z_index = -1
 
 [node name="Player" parent="." unique_id=2128749929 instance=ExtResource("2_27ga2")]
 
-[node name="HeatedCoat" parent="Player" unique_id=694292350 node_paths=PackedStringArray("entity") instance=ExtResource("5_35c7g")]
+[node name="Trenchcoat" parent="Player" unique_id=2111385820 node_paths=PackedStringArray("entity") instance=ExtResource("6_uvldv")]
 entity = NodePath("..")
 
 [node name="FootSoldier" parent="." unique_id=1698442801 groups=["enemy"] instance=ExtResource("3_27ga2")]

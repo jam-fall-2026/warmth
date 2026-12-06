@@ -22,6 +22,7 @@ func die() -> void:
 	movement_component.speed = 0
 	if attack_component:
 		attack_component.disabled = true
+	entity.get_node("CollisionShape2D").disabled = true
 	var tween: Tween = get_tree().create_tween()
 	tween.tween_property(entity, "modulate:a", 0, 1)
 	Stats.add_score(10 * max_hp)
