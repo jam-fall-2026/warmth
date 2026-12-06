@@ -57,6 +57,9 @@ func _physics_process(_delta: float) -> void:
 	else:
 		sprite.flip_h = true
 	
+	var speed: float = sqrt(entity.velocity.x ** 2 + entity.velocity.y ** 2)
+	sprite.speed_scale = speed / 1000
+	
 	entity.move_and_slide()
 
 func _on_hitbox_body_entered(body: Node2D) -> void:
