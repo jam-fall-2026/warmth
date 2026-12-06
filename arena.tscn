@@ -41,9 +41,11 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="Bounds" type="StaticBody2D" parent="." unique_id=563263645]
+[node name="Node" type="Node" parent="." unique_id=1085560522]
 
-[node name="Cliff" type="Panel" parent="Bounds" unique_id=1789992279]
+[node name="Bounds" type="StaticBody2D" parent="Node" unique_id=563263645]
+
+[node name="Cliff" type="Panel" parent="Node/Bounds" unique_id=1789992279]
 z_index = -1
 offset_left = -10332.896
 offset_top = -8027.0
@@ -51,7 +53,7 @@ offset_right = 10326.896
 offset_bottom = 7672.0
 theme_override_styles/panel = SubResource("StyleBoxTexture_4xgjc")
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Bounds" unique_id=2076940745]
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Node/Bounds" unique_id=2076940745]
 build_mode = 1
 polygon = PackedVector2Array(-10244, -7228, 10240, -7221, 10240, 7643, -10245, 7642)
 

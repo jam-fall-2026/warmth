@@ -7,6 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://r13cv2b4evx5" path="res://enemies/components/drop_component.tscn" id="5_o12co"]
 [ext_resource type="Script" uid="uid://cuohepi54k8cg" path="res://equipment/equipment.gd" id="6_hhujh"]
 [ext_resource type="Resource" uid="uid://d4ih87m7pxwtv" path="res://equipment/coats/heated_coat/heated_coat.tres" id="7_g6s2r"]
+[ext_resource type="PackedScene" uid="uid://cq50u1la654w1" path="res://enemy_thermometer.tscn" id="8_g6s2r"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_4xgjc"]
 radius = 60.0
@@ -40,3 +41,7 @@ entity = NodePath("..")
 drop_pool = Dictionary[ExtResource("6_hhujh"), float]({
 ExtResource("7_g6s2r"): 1.0
 })
+
+[node name="EnemyThermometer" parent="." unique_id=750961289 node_paths=PackedStringArray("health_component") instance=ExtResource("8_g6s2r")]
+position = Vector2(-1, -123)
+health_component = NodePath("../HealthComponent")

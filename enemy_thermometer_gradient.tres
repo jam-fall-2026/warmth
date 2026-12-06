@@ -2,4 +2,4 @@
 
 [resource]
 interpolation_color_space = 1
-colors = PackedColorArray(0.33608988, 0.6547577, 0.8930902, 1, 0.96862745, 0.36078432, 0.14117648, 1)
+colors = PackedColorArray(0.96862745, 0.36078432, 0.14117648, 1, 0.33608988, 0.6547577, 0.8930902, 1)
