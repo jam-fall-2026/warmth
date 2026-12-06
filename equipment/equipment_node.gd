@@ -11,6 +11,7 @@ var entity_sprite: AnimatedSprite2D
 func _ready() -> void:
 	entity_sprite = entity.get_node(^"Sprite")
 	entity_sprite.frame_changed.connect(_on_entity_frame_changed)
+	_on_entity_frame_changed()
 
 
 func _on_entity_frame_changed() -> void:
