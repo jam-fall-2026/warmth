@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://udkpadjidlhy"]
+
+[ext_resource type="Texture2D" uid="uid://ccksokf4ckt7h" path="res://enemies/the_grabber.png" id="1_yr4l5"]
+[ext_resource type="PackedScene" uid="uid://df1t8vg0lqvd6" path="res://enemies/components/walk_component.tscn" id="2_qwsxr"]
+[ext_resource type="PackedScene" uid="uid://cgc4kueuiptt2" path="res://enemies/components/melee_attack_component.tscn" id="3_dodmw"]
+[ext_resource type="PackedScene" uid="uid://cdkclf5t8tcyc" path="res://enemies/components/health_component.tscn" id="4_la3o7"]
+[ext_resource type="PackedScene" uid="uid://r13cv2b4evx5" path="res://enemies/components/drop_component.tscn" id="5_bix2w"]
+[ext_resource type="PackedScene" uid="uid://cq50u1la654w1" path="res://enemy_thermometer.tscn" id="8_vlajt"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_yr4l5"]
+radius = 79.0
+
+[node name="BluestElf" type="CharacterBody2D" unique_id=1698442801]
+collision_layer = 4
+collision_mask = 4
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1070653043]
+texture = ExtResource("1_yr4l5")
+offset = Vector2(-105, -150)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1733689844]
+shape = SubResource("CircleShape2D_yr4l5")
+
+[node name="WalkComponent" parent="." unique_id=1773259643 node_paths=PackedStringArray("entity", "sprite") instance=ExtResource("2_qwsxr")]
+entity = NodePath("..")
+speed = 350.0
+sprite = NodePath("../Sprite2D")
+
+[node name="MeleeAttackComponent" parent="." unique_id=1896419177 node_paths=PackedStringArray("entity") instance=ExtResource("3_dodmw")]
+entity = NodePath("..")
+
+[node name="HealthComponent" parent="." unique_id=1939018981 node_paths=PackedStringArray("entity", "movement_component", "attack_component") instance=ExtResource("4_la3o7")]
+entity = NodePath("..")
+movement_component = NodePath("../WalkComponent")
+attack_component = NodePath("../MeleeAttackComponent")
+max_hp = 10
+
+[node name="DropComponent" parent="." unique_id=154322017 node_paths=PackedStringArray("entity") instance=ExtResource("5_bix2w")]
+entity = NodePath("..")
+
+[node name="EnemyThermometer" parent="." unique_id=750961289 node_paths=PackedStringArray("health_component") instance=ExtResource("8_vlajt")]
+position = Vector2(-1, -394)
+health_component = NodePath("../HealthComponent")
