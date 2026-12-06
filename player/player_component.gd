@@ -63,11 +63,13 @@ func _physics_process(_delta: float) -> void:
 	entity.move_and_slide()
 
 func _on_hitbox_body_entered(body: Node2D) -> void:
-	Stats.hp -= body.damage
-	
 	if body.is_in_group("projectile"):
 		body.queue_free()
-	
+	damage(body.damage)
+
+
+func damage(amount: int) -> void:
+	Stats.hp -= amount
 	if Stats.hp <= 0:
 		ice_sprite.visible = true
 		get_tree().paused = true
